@@ -2,7 +2,13 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 # Deliverables
 
-1. [Deliverable 1: product vision board](https://docs.google.com/spreadsheets/d/19_J4LtQcXErvFDzpGLrwk8ch5NVIxSI28QG8rE3UOd4/edit?usp=sharing)
+1. [Deliverable 1: Product Vision Board](https://docs.google.com/spreadsheets/d/19_J4LtQcXErvFDzpGLrwk8ch5NVIxSI28QG8rE3UOd4/edit?usp=sharing)
+
+2. [Deliverable 2: Requirements Classification](https://eafit-my.sharepoint.com/:w:/g/personal/acarmonas_eafit_edu_co/EVcwzvZIeFlGn3kY5AD1HbkBX3fH6Twowd42MhIFMapx2g?e=EA4fSn)
+
+3. [Deliverable 3: Domain Model](https://eafit-my.sharepoint.com/:u:/g/personal/acarmonas_eafit_edu_co/EYJ2RDMvz6RBgGc7G9mfA7QBHa1XwFjnF0sQSdYtpwVqhw?e=xag7OM) 
+
+4. [Deliverable 4: Requirements Specification](https://eafit-my.sharepoint.com/:x:/g/personal/acarmonas_eafit_edu_co/ETG_oopgDZhAizpRuA8_m0cBfrHX9Gi7yw6Peg7OEqaimg?e=pckUN8) 
 
 # Reports
 
