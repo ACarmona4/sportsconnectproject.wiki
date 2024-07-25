@@ -1,1 +1,0 @@
-Here are all the deliverables about SportsConnect EAFIT.
