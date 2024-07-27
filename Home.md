@@ -6,7 +6,7 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 2. [Deliverable 2: Requirements Classification](https://eafit-my.sharepoint.com/:w:/g/personal/acarmonas_eafit_edu_co/EVcwzvZIeFlGn3kY5AD1HbkBX3fH6Twowd42MhIFMapx2g?e=EA4fSn)
 
-3. [Deliverable 3: Domain Model](https://eafit-my.sharepoint.com/:u:/g/personal/acarmonas_eafit_edu_co/EYJ2RDMvz6RBgGc7G9mfA7QBHa1XwFjnF0sQSdYtpwVqhw?e=xag7OM) 
+3. [Deliverable 3: Domain Model](https://app.diagrams.net/#G1D1WeGDJ3BJdEpGbD6cTjqcpCKQZkkpDm#%7B%22pageId%22%3A%22C5RBs43oDa-KdzZeNtuy%22%7D) 
 
 4. [Deliverable 4: Requirements Specification](https://eafit-my.sharepoint.com/:x:/g/personal/acarmonas_eafit_edu_co/ETG_oopgDZhAizpRuA8_m0cBfrHX9Gi7yw6Peg7OEqaimg?e=pckUN8) 
 
