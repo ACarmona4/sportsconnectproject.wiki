@@ -14,7 +14,7 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 1. Weekly Meetings
 
-   I. [22/07/2024 - 28/07/2024](https://github.com/ACarmona4/SportsConnect/wiki/Week-2-%E2%80%90-July-22nd)
+   I. [Week 2 - July 22nd]()
 
  
 
