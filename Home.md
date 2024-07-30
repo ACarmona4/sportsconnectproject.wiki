@@ -14,7 +14,7 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
  
 # Activities 
 
-1. [Product Vision Board](https://docs.google.com/spreadsheets/d/19_J4LtQcXErvFDzpGLrwk8ch5NVIxSI28QG8rE3UOd4/edit?usp=sharing)
+1. [Product Vision Board](./VisionBoard)
 
 2. [Requirements Classification](https://eafit-my.sharepoint.com/:w:/g/personal/acarmonas_eafit_edu_co/EVcwzvZIeFlGn3kY5AD1HbkBX3fH6Twowd42MhIFMapx2g?e=EA4fSn)
 
