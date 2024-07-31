@@ -7,9 +7,9 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 1. Weekly Meetings
 
-   I. [Week 2 - July 22nd](./Week2)
+   I. [Weekly 1 - 24/07/2024](./Week2)
 
-   II. [Week 3 - July 29th](./Week3)
+   II. [Weekly 2 - 31/07/2024](./Week3)
 
  
 # Activities 
