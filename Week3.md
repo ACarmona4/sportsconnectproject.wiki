@@ -6,6 +6,6 @@ Weekly #2
 
 • Alejandro Carmona: This week I focused mainly on the project documentation, organizing all reports and activities in their respective places. Also, I contributed to the revision of the vision board and the classification of the requirements. Next week, my focus will be on starting to develop the project, specifically advancing the proposed requirements for sprint 1. This week, there were no major complications in our work.
 
-• Miguel Alejandro Gómez:
+• Miguel Alejandro Gómez: This week, I worked on making corrections based on the teacher's comments, specifically adding new characteristics to the vision board and classifying the requirements. Next week, I will focus on project development with the first requirements defined for sprint 1. No significant complications were encountered.
 
 • Santiago Ramírez:
