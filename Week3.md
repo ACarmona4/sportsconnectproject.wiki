@@ -8,4 +8,4 @@ Weekly #2
 
 • Miguel Alejandro Gómez: This week, I worked on making corrections based on the teacher's comments, specifically adding new characteristics to the vision board and classifying the requirements. Next week, I will focus on project development with the first requirements defined for sprint 1. No significant complications were encountered.
 
-• Santiago Ramírez:
+• Santiago Rodríguez: This week i worked on the creation of the Domain model, taking into consideration all the requirements that the team created and also comparing with another similar projects to be more eficent with the type of data and the attributes necessary. This week there were no complications.
