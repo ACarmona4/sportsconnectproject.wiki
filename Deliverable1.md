@@ -14,6 +14,7 @@ This project aims to provide the EAFIT community with an update to the current s
 
 ## 1.2 Scope
 
+This project aims to develop a web application called SportsConnect, a solution that will allow its users to reserve their preferred sports venues at EAFIT University. The system will also enable users to know the occupancy, status, and other relevant data about these spaces. The main objective of this project is to make life easier for those who use these services by allowing them to make reservations from the comfort of their devices, giving them the opportunity to stay updated on these spaces, and avoiding the current slow and tedious processes for booking any sports venue at the university. Overall, the goal is to encourage more members of the EAFIT community to use these spaces, as some currently avoid them due to the lengthy reservation process, thereby fostering a more active community that takes advantage of the opportunities provided by the university.
 
 
 ## 1.3 Product Overview
