@@ -10,7 +10,11 @@
 
 ## 1.1 Purpose
 
+This project aims to provide the EAFIT community with an update to the current sports venue reservation system within the university, optimizing waiting times and facilitating the entire reservation process.
+
 ## 1.2 Scope
+
+
 
 ## 1.3 Product Overview
 
