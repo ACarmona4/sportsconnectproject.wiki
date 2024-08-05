@@ -4,7 +4,7 @@
 
 ## 1.1 Purpose
 
-As part of EAFIT University, it is well known that the current reservation process at the university involves very mechanical procedures, which tend to be lengthy and prone to errors. Additionally, it is limited by very specific service hours and outdated, inefficient methods that hinder university members from using these spaces. This project aims to improve the current sports venue reservation process at the university, facilitating and optimizing the entire reservation process.
+As part of EAFIT University, it is well known that the current reservation process at the university involves very mechanical procedures, which tend to be lengthy and prone to errors. Additionally, it is limited by very specific service hours and outdated, inefficient methods that hinder university members from using these spaces. This project aims to improve the current sports venue reservation process at the university, facilitating and optimizing the entire reservation process, saving users time and avoiding possible mistakes while making any type of reservation.
 
 ## 1.2 Scope
 
