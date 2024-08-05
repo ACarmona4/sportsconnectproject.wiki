@@ -11,6 +11,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
    II. [Weekly 2 - 31/07/2024](./Week3)
 
+   III. [Weekly 3 - 07/08/2024](./Week4)
+
  
 # Activities 
 
