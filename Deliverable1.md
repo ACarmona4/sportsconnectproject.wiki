@@ -30,7 +30,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.1 External Interfaces
 
-1. User Booking Interface
+**1. User Booking Interface**
 
 	•	a) Name of item: User Booking Interface
 
@@ -57,7 +57,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 	•	l) End messages: Success or error messages displayed in-app and sent via email.
 
 
-2. Admin Management Interface
+**2. Admin Management Interface**
 
 	•	a) Name of item: Admin Management Interface
 
@@ -83,7 +83,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 	•	l) End messages: Confirmation or error messages logged and displayed to admin.
 
-3. Payment Gateway Interface
+**3. Payment Gateway Interface**
 
 	•	a) Name of item: Payment Gateway Interface
 
