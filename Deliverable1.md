@@ -195,7 +195,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 **UR01 - Email Reminders**
 
-• The system shall create a reminder for and send it via email to users regarding their upcoming reservations.
+• The system could create a reminder for and send it via email to users regarding their upcoming reservations.
 
 **UR02 - Facility Availability Notifications**
 
@@ -203,11 +203,11 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 **UR03 - Filtering Options**
 
-• The system must provide the users with the ability to filter the facilities by time and sport to easily find available options that meet their needs.
+• The system could provide the users with the ability to filter the facilities by time and sport to easily find available options that meet their needs.
 
 **UR04 - Notification Preferences**
 
-• The system shall allow users to customize their notification preferences for receiving updates about reservations, cancellations, and facility availability.
+• The system could allow users to customize their notification preferences for receiving updates about reservations, cancellations, and facility availability.
 
 **UR05 - User-Friendly Interface Design**
 
