@@ -240,23 +240,27 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 **DBR01 - User Information Storage**
 
-	• The database shall store user information, such as names, emails, roles (student, admin, non-member), and login credentials. This information will be used frequently for logging in and updating profiles. Email addresses must be unique.
-
+	• The database shall store user information, such as names, emails, roles (student, admin, non-member), and login credentials.
+ 
 **DBR02 - Facility Data Management**
 
-	• The database shall store data about sports facilities, including name, location, type, capacity, and available times. This data will be accessible for checking availability and updating information by admins. Each facility must have a unique name.
+	• The database shall store data about sports facilities, including name, location, type, capacity, and available times. 
 
 **DBR03 - Booking Records**
 
-	• The database shall record booking information, such as user, facility, date, and time. These records will be used frequently to verify and manage bookings. Duplicate bookings for the same facility at the same time will not be allowed.
+	• The database shall record booking information, such as user, facility, date, and time. 
 
 **DBR04 - Payment Transactions**
 
-	• The database shall store payment records, including user, amount, payment method, and transaction date. Users can view their payments, and admins can review all records. Each transaction must have a unique identifier.
+	• The database shall store payment records, including user, amount, payment method, and transaction date.
 
-**DBR05 - Feedback and Waitlists**
+**DBR05 - Database Access Frequency**
 
-	• The database shall store user feedback and waitlists for facilities. Users can submit feedback and join waitlists, while admins can view and manage this information. Feedback must be linked to specific users, and waitlists should be managed in chronological order.
+	• The database must handle frequent access for user authentication, booking verification, and facility availability checks to ensure efficient operation during peak times.
+
+**DBR06 - Database Access Capabilities**
+
+	• The system must allow both users and administrators to access the database for retrieving and managing data, ensuring that users can view and update their reservations, while administrators can manage facilities and user information.
 
 ## 3.6 Design Constraints
 
