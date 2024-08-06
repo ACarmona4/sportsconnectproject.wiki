@@ -50,9 +50,9 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 	•	i) Window formats/organization: Responsive design for desktop and mobile devices.
 
-	•	j) Data formats: JSON for data exchange between client and server.
+	•	j) Data formats: 
 
-	•	k) Command formats: HTTP/HTTPS requests for booking actions.
+	•	k) Command formats: 
 
 	•	l) End messages: Success or error messages displayed in-app and sent via email.
 
@@ -77,9 +77,9 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 	•	i) Window formats/organization: Designed for desktop use with navigation panels and detailed views.
 
-	•	j) Data formats: JSON/XML for system data management.
+	•	j) Data formats: 
 
-	•	k) Command formats: SQL queries for database management and RESTful API calls.
+	•	k) Command formats: 
 
 	•	l) End messages: Confirmation or error messages logged and displayed to admin.
 
@@ -93,7 +93,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 	•	d) Valid range, accuracy, and/or tolerance: Transactions must include valid payment information and confirmation of successful payment.
 
-	•	e) Units of measure: Currency (e.g., COP).
+	•	e) Units of measure: Currency (COP).
 
 	•	f) Timing: Instantaneous processing upon payment submission.
 
@@ -103,9 +103,9 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 	•	i) Window formats/organization: Mobile and desktop compatible with secure input fields.
 
-	•	j) Data formats: Encrypted data transfer using standard protocols (e.g., SSL/TLS).
+	•	j) Data formats: 
 
-	•	k) Command formats: API calls to payment provider.
+	•	k) Command formats: 
 
 	•	l) End messages: Payment success or failure notifications sent to user.
 
