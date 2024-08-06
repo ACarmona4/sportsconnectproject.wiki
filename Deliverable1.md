@@ -113,6 +113,27 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.3 Usability Requirements
 
+UR01 - Email Reminders
+
+	•	The system shall create a reminder for and send it via email to users regarding their upcoming reservations.
+
+UR02 - Facility Availability Notifications
+
+	•	The system could notify users of the availability of facilities of interest via email.
+
+UR03 - Filtering Options
+
+	•	The system must provide the users with the ability to filter the facilities by time and sport to easily find available options that meet their needs.
+
+UR04 - Notification Preferences
+
+	•	The system shall allow users to customize their notification preferences for receiving updates about reservations, cancellations, and facility availability.
+
+UR05 - User-Friendly Interface Design
+
+	•	The system shall have a user-friendly interface with intuitive navigation and clear instructions, ensuring that users can easily complete tasks such as making reservations, managing bookings, and updating their profiles without requiring extensive training or assistance.
+
+
 ## 3.4 Performance Requirements
 
 ## 3.5 Logical Database Requirements
