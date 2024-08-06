@@ -179,9 +179,9 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 • The system could conduct a weekly review of important data which can be viewed by admins.
 
-**FR18 - Feedback Submission**
+**FR18 - Email Reminders**
 
-• After a user completes a reservation, the system could allow users to submit feedback regarding their experience with the facilities and the reservation process.
+• The system could create a reminder for each reservation and send it via email to users regarding their upcoming reservations.
 
 **FR19 - Waitlist Management**
 
@@ -193,9 +193,9 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.3 Usability Requirements
 
-**UR01 - Email Reminders**
+**UR01 - Feedback Submission**
 
-• The system could create a reminder for and send it via email to users regarding their upcoming reservations.
+• After a user completes a reservation, the system could allow users to submit feedback regarding their experience with the facilities and the reservation process.
 
 **UR02 - Facility Availability Notifications**
 
@@ -218,7 +218,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 **PR01 - Response Time**
 
-• The system shall provide a response time of no more than 2 seconds for any user action, such as logging in, making a reservation, or checking facility availability, under normal load conditions.
+• The system shall provide a response time of no more than 5 seconds for any user action, such as logging in, making a reservation, or checking facility availability, under normal load conditions.
 
 **PR02 - Concurrent Users**
 
