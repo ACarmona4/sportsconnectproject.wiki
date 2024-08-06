@@ -30,6 +30,85 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.1 External Interfaces
 
+1. User Booking Interface
+
+	•	a) Name of item: User Booking Interface
+
+	•	b) Description of purpose: Allows users to view available facilities, initiate booking requests, and manage their reservations.
+
+	•	c) Source of input or destination of output: Input from registered users via a web application; output includes booking confirmation and updates sent via email.
+
+	•	d) Valid range, accuracy, and/or tolerance: Inputs must include valid user credentials and booking details (e.g., date, time, facility).
+
+	•	e) Units of measure: N/A
+
+	•	f) Timing: Real-time interaction during user session.
+
+	•	g) Relationships to other inputs/outputs: Relies on availability data from the Facility Management System and user authentication data.
+
+	•	h) Screen formats/organization: User-friendly interface with calendar view for availability and forms for booking details.
+
+	•	i) Window formats/organization: Responsive design for desktop and mobile devices.
+
+	•	j) Data formats: JSON for data exchange between client and server.
+
+	•	k) Command formats: HTTP/HTTPS requests for booking actions.
+
+	•	l) End messages: Success or error messages displayed in-app and sent via email.
+
+
+2. Admin Management Interface
+
+	•	a) Name of item: Admin Management Interface
+
+	•	b) Description of purpose: Enables administrators to manage facility availability, user access, and system configurations.
+
+	•	c) Source of input or destination of output: Input from system administrators; output includes confirmation of updates and system logs.
+
+	•	d) Valid range, accuracy, and/or tolerance: Requires valid admin credentials and precise data entry for facility settings.
+
+	•	e) Units of measure: N/A
+
+	•	f) Timing: Changes take effect immediately or as scheduled by admin.
+
+	•	g) Relationships to other inputs/outputs: Interfaces with the Booking System for real-time availability updates.
+
+	•	h) Screen formats/organization: Dashboard layout with sections for facility management, user access, and system settings.
+
+	•	i) Window formats/organization: Designed for desktop use with navigation panels and detailed views.
+
+	•	j) Data formats: JSON/XML for system data management.
+
+	•	k) Command formats: SQL queries for database management and RESTful API calls.
+
+	•	l) End messages: Confirmation or error messages logged and displayed to admin.
+
+3. Payment Gateway Interface
+
+	•	a) Name of item: Payment Gateway Interface
+
+	•	b) Description of purpose: Processes payments for reservations made by non-members of the EAFIT community.
+
+	•	c) Source of input or destination of output: Inputs from users completing payment transactions; output includes payment confirmation.
+
+	•	d) Valid range, accuracy, and/or tolerance: Transactions must include valid payment information and confirmation of successful payment.
+
+	•	e) Units of measure: Currency (e.g., COP).
+
+	•	f) Timing: Instantaneous processing upon payment submission.
+
+	•	g) Relationships to other inputs/outputs: Connects to user booking system and financial records.
+
+	•	h) Screen formats/organization: Secure payment form integrated within the booking process.
+
+	•	i) Window formats/organization: Mobile and desktop compatible with secure input fields.
+
+	•	j) Data formats: Encrypted data transfer using standard protocols (e.g., SSL/TLS).
+
+	•	k) Command formats: API calls to payment provider.
+
+	•	l) End messages: Payment success or failure notifications sent to user.
+
 ## 3.2 Functions
 
 ## 3.3 Usability Requirements
