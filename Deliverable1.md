@@ -238,6 +238,26 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.5 Logical Database Requirements
 
+**DBR01 - User Information Storage**
+
+	• The database shall store user information, such as names, emails, roles (student, admin, non-member), and login credentials. This information will be used frequently for logging in and updating profiles. Email addresses must be unique.
+
+**DBR02 - Facility Data Management**
+
+	• The database shall store data about sports facilities, including name, location, type, capacity, and available times. This data will be accessible for checking availability and updating information by admins. Each facility must have a unique name.
+
+**DBR03 - Booking Records**
+
+	• The database shall record booking information, such as user, facility, date, and time. These records will be used frequently to verify and manage bookings. Duplicate bookings for the same facility at the same time will not be allowed.
+
+**DBR04 - Payment Transactions**
+
+	• The database shall store payment records, including user, amount, payment method, and transaction date. Users can view their payments, and admins can review all records. Each transaction must have a unique identifier.
+
+**DBR05 - Feedback and Waitlists**
+
+	• The database shall store user feedback and waitlists for facilities. Users can submit feedback and join waitlists, while admins can view and manage this information. Feedback must be linked to specific users, and waitlists should be managed in chronological order.
+
 ## 3.6 Design Constraints
 
 # 4. Video
