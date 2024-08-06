@@ -32,235 +32,235 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 **1. User Booking Interface**
 
-	• a) Name of item: User Booking Interface
+• a) Name of item: User Booking Interface
 
-	• b) Description of purpose: Allows users to view available facilities, start booking requests, and manage their reservations.
+• b) Description of purpose: Allows users to view available facilities, start booking requests, and manage their reservations.
 
-	• c) Source of input or destination of output: Input from registered users via a web application; output includes booking confirmation and updates sent via email.
+• c) Source of input or destination of output: Input from registered users via a web application; output includes booking confirmation and updates sent via email.
 
-	• d) Valid range, accuracy, and/or tolerance: Inputs must include valid user credentials and booking details (e.g., date, time, facility).
+• d) Valid range, accuracy, and/or tolerance: Inputs must include valid user credentials and booking details (e.g., date, time, facility).
 
-	• e) Units of measure: N/A
+• e) Units of measure: N/A
 
-	• f) Timing: Real-time interaction during user session.
+• f) Timing: Real-time interaction during user session.
 
-	• g) Relationships to other inputs/outputs: Relies on availability data from the Facility Management System and user authentication data.
+• g) Relationships to other inputs/outputs: Relies on availability data from the Facility Management System and user authentication data.
 
-	• h) Screen formats/organization: User-friendly interface with calendar view for availability and forms for booking details.
+• h) Screen formats/organization: User-friendly interface with calendar view for availability and forms for booking details.
 
-	• i) Window formats/organization: Responsive design for desktop and mobile devices.
+• i) Window formats/organization: Responsive design for desktop and mobile devices.
 
-	• j) Data formats: 
+• j) Data formats: 
 
-	• k) Command formats: 
+• k) Command formats: 
 
-	• l) End messages: Success or error messages displayed in-app and sent via email.
+• l) End messages: Success or error messages displayed in-app and sent via email.
 
 
 **2. Admin Management Interface**
 
-	• a) Name of item: Admin Management Interface
+• a) Name of item: Admin Management Interface
 
-	• b) Description of purpose: Enables administrators to manage facility availability, user access, and system configurations.
+• b) Description of purpose: Enables administrators to manage facility availability, user access, and system configurations.
 
-	• c) Source of input or destination of output: Input from system administrators; output includes confirmation of updates and system logs.
+• c) Source of input or destination of output: Input from system administrators; output includes confirmation of updates and system logs.
 
-	• d) Valid range, accuracy, and/or tolerance: Requires valid admin credentials and precise data entry for facility settings.
+• d) Valid range, accuracy, and/or tolerance: Requires valid admin credentials and precise data entry for facility settings.
 
-	• e) Units of measure: N/A
+• e) Units of measure: N/A
 
-	• f) Timing: Changes take effect immediately or as scheduled by admin.
+• f) Timing: Changes take effect immediately or as scheduled by admin.
 
-	• g) Relationships to other inputs/outputs: Interfaces with the Booking System for real-time availability updates.
+• g) Relationships to other inputs/outputs: Interfaces with the Booking System for real-time availability updates.
 
-	• h) Screen formats/organization: Dashboard layout with sections for facility management, user access, and system settings.
+• h) Screen formats/organization: Dashboard layout with sections for facility management, user access, and system settings.
 
-	• i) Window formats/organization: Designed for desktop use with navigation panels and detailed views.
+• i) Window formats/organization: Designed for desktop use with navigation panels and detailed views.
 
-	• j) Data formats: 
+• j) Data formats: 
 
-	• k) Command formats: 
+• k) Command formats: 
 
-	• l) End messages: Confirmation or error messages logged and displayed to admin.
+• l) End messages: Confirmation or error messages logged and displayed to admin.
 
 **3. Payment Gateway Interface**
 
-	• a) Name of item: Payment Gateway Interface
+• a) Name of item: Payment Gateway Interface
 
-	• b) Description of purpose: Processes payments for reservations made by non-members of the EAFIT community.
+• b) Description of purpose: Processes payments for reservations made by non-members of the EAFIT community.
 
-	• c) Source of input or destination of output: Inputs from users completing payment transactions; output includes payment confirmation.
+• c) Source of input or destination of output: Inputs from users completing payment transactions; output includes payment confirmation.
 
-	• d) Valid range, accuracy, and/or tolerance: Transactions must include valid payment information and confirmation of successful payment.
+• d) Valid range, accuracy, and/or tolerance: Transactions must include valid payment information and confirmation of successful payment.
 
-	• e) Units of measure: Currency (COP).
+• e) Units of measure: Currency (COP).
 
-	• f) Timing: Instantaneous processing upon payment submission.
+• f) Timing: Instantaneous processing upon payment submission.
 
-	• g) Relationships to other inputs/outputs: Connects to user booking system and financial records.
+• g) Relationships to other inputs/outputs: Connects to user booking system and financial records.
 
-	• h) Screen formats/organization: Secure payment form integrated within the booking process.
+• h) Screen formats/organization: Secure payment form integrated within the booking process.
 
-	• i) Window formats/organization: Mobile and desktop compatible with secure input fields.
+• i) Window formats/organization: Mobile and desktop compatible with secure input fields.
 
-	• j) Data formats: 
+• j) Data formats: 
 
-	• k) Command formats: 
+• k) Command formats: 
 
-	• l) End messages: Payment success or failure notifications sent to user.
+• l) End messages: Payment success or failure notifications sent to user.
 
 ## 3.2 Functions
 
 **FR01 - Facility Creation**
 
-	• The system shall allow admins to create the facilities for booking.
+• The system shall allow admins to create the facilities for booking.
 
 **FR02 - Availability Check**
 
-	• If a user initiates a booking request, then the system shall check the current availability of the facilities.
+• If a user initiates a booking request, then the system shall check the current availability of the facilities.
 
 **FR03 - Reservation Confirmation**
 
-	• When the availability of a space is confirmed, the system shall make the reservation for the facility the user selected.
+• When the availability of a space is confirmed, the system shall make the reservation for the facility the user selected.
 
 **FR04 - Cancellation Request**
 
-	• If a user has an active reservation and requests to cancel it, the system shall cancel the reservation made by that user.
+• If a user has an active reservation and requests to cancel it, the system shall cancel the reservation made by that user.
 
 **FR05 - Reservation History**
 
-	• The system shall provide users with access to their reservation history, allowing them to view past and upcoming bookings.
+• The system shall provide users with access to their reservation history, allowing them to view past and upcoming bookings.
 
 **FR06 - Access Restriction**
 
-	• The system shall allow admins to restrict access to a facility if they need to.
+• The system shall allow admins to restrict access to a facility if they need to.
 
 **FR07 - Facility Information Update**
 
-	• The system shall update the facilities information as needed by an admin.
+• The system shall update the facilities information as needed by an admin.
 
 **FR08 - Facility Information Deletion**
 
-	• The system shall delete the facilities information as needed by an admin.
+• The system shall delete the facilities information as needed by an admin.
 
 **FR09 - Reservation Update**
 
-	• If a user has an active reservation and requests to update it, the system must check the availability of the facility and notify the user if it is possible to do so.
+• If a user has an active reservation and requests to update it, the system must check the availability of the facility and notify the user if it is possible to do so.
 
 **FR10 - Date Limit Definition**
 
-	• The system shall define date limits to make reservations.
+• The system shall define date limits to make reservations.
 
 **FR11 - User Sign-Up**
 
-	• If it is a user’s first time using the web, the system shall allow the user to sign up.
+• If it is a user’s first time using the web, the system shall allow the user to sign up.
 
 **FR12 - Login Functionality**
 
-	• When accessing the system, users and admins shall log in.
+• When accessing the system, users and admins shall log in.
 
 **FR13 - User Status Verification**
 
-	• When a user completes the sign-up, the system shall verify the user’s status, determining whether they are part of the EAFIT community or not.
+• When a user completes the sign-up, the system shall verify the user’s status, determining whether they are part of the EAFIT community or not.
 
 **FR14 - Reservation Limit**
 
-	• The system should limit reservations per user per week.
+• The system should limit reservations per user per week.
 
 **FR15 - Profile Management**
 
-	• The system shall allow users to update their personal information, such as contact details and preferences, within their profile settings.
+• The system shall allow users to update their personal information, such as contact details and preferences, within their profile settings.
 
 **FR16 - Payment for Non-Members**
 
-	• After a user logs in, the system shall allow non-members of the EAFIT community to pay for each reservation they make.
+• After a user logs in, the system shall allow non-members of the EAFIT community to pay for each reservation they make.
 
 **FR17 - Data Review**
 
-	• The system could conduct a weekly review of important data which can be viewed by admins.
+• The system could conduct a weekly review of important data which can be viewed by admins.
 
 **FR18 - Feedback Submission**
 
-	• After a user completes a reservation, the system could allow users to submit feedback regarding their experience with the facilities and the reservation process.
+• After a user completes a reservation, the system could allow users to submit feedback regarding their experience with the facilities and the reservation process.
 
 **FR19 - Waitlist Management**
 
-	• The system could allow users to join a waitlist for facilities that are fully booked and notify them when a reservation becomes available.
+• The system could allow users to join a waitlist for facilities that are fully booked and notify them when a reservation becomes available.
 
 **FR20 - Payment Receipt Generation**
 
-	• The system shall generate a payment receipt for each transaction made by non-members of the EAFIT community and send it to them via email.
+• The system shall generate a payment receipt for each transaction made by non-members of the EAFIT community and send it to them via email.
 
 ## 3.3 Usability Requirements
 
 **UR01 - Email Reminders**
 
-	• The system shall create a reminder for and send it via email to users regarding their upcoming reservations.
+• The system shall create a reminder for and send it via email to users regarding their upcoming reservations.
 
 **UR02 - Facility Availability Notifications**
 
-	• The system could notify users of the availability of facilities of interest via email.
+• The system could notify users of the availability of facilities of interest via email.
 
 **UR03 - Filtering Options**
 
-	• The system must provide the users with the ability to filter the facilities by time and sport to easily find available options that meet their needs.
+• The system must provide the users with the ability to filter the facilities by time and sport to easily find available options that meet their needs.
 
 **UR04 - Notification Preferences**
 
-	• The system shall allow users to customize their notification preferences for receiving updates about reservations, cancellations, and facility availability.
+• The system shall allow users to customize their notification preferences for receiving updates about reservations, cancellations, and facility availability.
 
 **UR05 - User-Friendly Interface Design**
 
-	• The system shall have a user-friendly interface with intuitive navigation and clear instructions, ensuring that users can easily complete tasks such as making reservations, managing bookings, and updating their profiles without requiring extensive training or assistance.
+• The system shall have a user-friendly interface with intuitive navigation and clear instructions, ensuring that users can easily complete tasks such as making reservations, managing bookings, and updating their profiles without requiring extensive training or assistance.
 
 
 ## 3.4 Performance Requirements
 
 **PR01 - Response Time**
 
-	• The system shall provide a response time of no more than 2 seconds for any user action, such as logging in, making a reservation, or checking facility availability, under normal load conditions.
+• The system shall provide a response time of no more than 2 seconds for any user action, such as logging in, making a reservation, or checking facility availability, under normal load conditions.
 
 **PR02 - Concurrent Users**
 
-	• The system shall support up to 100 concurrent users without a significant degradation in performance, ensuring that multiple users can access and use the system simultaneously.
+• The system shall support up to 100 concurrent users without a significant degradation in performance, ensuring that multiple users can access and use the system simultaneously.
 
 **PR03 - Data Retrieval Speed**
 
-	• The system shall retrieve user reservation history and facility availability data within 3 seconds to ensure quick access to important information.
+• The system shall retrieve user reservation history and facility availability data within 3 seconds to ensure quick access to important information.
 
 **PR04 - Transaction Processing**
 
-	• The system shall process payment transactions within 5 seconds to ensure a smooth and efficient payment experience for non-members of the EAFIT community.
+• The system shall process payment transactions within 5 seconds to ensure a smooth and efficient payment experience for non-members of the EAFIT community.
 
 **PR05 - System Uptime**
 
-	• The system shall maintain an uptime of at least 99% during operational hours, ensuring availability for users to make and manage reservations consistently.
+• The system shall maintain an uptime of at least 99% during operational hours, ensuring availability for users to make and manage reservations consistently.
 
 ## 3.5 Logical Database Requirements
 
 **DBR01 - User Information Storage**
 
-	• The database shall store user information, such as names, emails, roles (student, admin, non-member), and login credentials.
+• The database shall store user information, such as names, emails, roles (student, admin, non-member), and login credentials.
  
 **DBR02 - Facility Data Management**
 
-	• The database shall store data about sports facilities, including name, location, type, capacity, and available times. 
+• The database shall store data about sports facilities, including name, location, type, capacity, and available times. 
 
 **DBR03 - Booking Records**
 
-	• The database shall record booking information, such as user, facility, date, and time. 
+• The database shall record booking information, such as user, facility, date, and time. 
 
 **DBR04 - Payment Transactions**
 
-	• The database shall store payment records, including user, amount, payment method, and transaction date.
+• The database shall store payment records, including user, amount, payment method, and transaction date.
 
 **DBR05 - Database Access Frequency**
 
-	• The database must handle frequent access for user authentication, booking verification, and facility availability checks to ensure efficient operation during peak times.
+• The database must handle frequent access for user authentication, booking verification, and facility availability checks to ensure efficient operation during peak times.
 
 **DBR06 - Database Access Capabilities**
 
-	• The system must allow both users and administrators to access the database for retrieving and managing data, ensuring that users can view and update their reservations, while administrators can manage facilities and user information.
+• The system must allow both users and administrators to access the database for retrieving and managing data, ensuring that users can view and update their reservations, while administrators can manage facilities and user information.
 
 ## 3.6 Design Constraints
 
