@@ -216,6 +216,26 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.4 Performance Requirements
 
+**PR01 - Response Time**
+
+	• The system shall provide a response time of no more than 2 seconds for any user action, such as logging in, making a reservation, or checking facility availability, under normal load conditions.
+
+**PR02 - Concurrent Users**
+
+	• The system shall support up to 100 concurrent users without a significant degradation in performance, ensuring that multiple users can access and use the system simultaneously.
+
+**PR03 - Data Retrieval Speed**
+
+	• The system shall retrieve user reservation history and facility availability data within 3 seconds to ensure quick access to important information.
+
+**PR04 - Transaction Processing**
+
+	• The system shall process payment transactions within 5 seconds to ensure a smooth and efficient payment experience for non-members of the EAFIT community.
+
+**PR05 - System Uptime**
+
+	• The system shall maintain an uptime of at least 99% during operational hours, ensuring availability for users to make and manage reservations consistently.
+
 ## 3.5 Logical Database Requirements
 
 ## 3.6 Design Constraints
