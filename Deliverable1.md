@@ -264,6 +264,18 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.6 Design Constraints
 
+**CR01 - No Integration with University Authentication System**
+
+• The system shall not integrate with the existing university authentication system, requiring the development of a standalone user authentication and verification process to manage logins and verify user status independently from the university's infrastructure.
+
+**CR02 - Platform Compatibility**
+
+• The system shall be designed to operate on both desktop and mobile web browsers, ensuring that all features are accessible and functional across multiple devices and platforms without requiring additional software installations.
+
+**CR03 - Django Data Storage Structure**
+
+• The system shall use the data storage structure provided by Django, ensuring that its built-in capabilities are taken advantage of to handle databases efficiently.
+
 # 4. Video
 
 
