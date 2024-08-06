@@ -111,6 +111,86 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 3.2 Functions
 
+FR01 - Facility Creation
+
+	•	The system shall allow admins to create the facilities for booking.
+
+FR02 - Availability Check
+
+	•	If a user initiates a booking request, then the system shall check the current availability of the facilities.
+
+FR03 - Reservation Confirmation
+
+	•	When the availability of a space is confirmed, the system shall make the reservation for the facility the user selected.
+
+FR04 - Cancellation Request
+
+	•	If a user has an active reservation and requests to cancel it, the system shall cancel the reservation made by that user.
+
+FR05 - Reservation History
+
+	•	The system shall provide users with access to their reservation history, allowing them to view past and upcoming bookings.
+
+FR06 - Access Restriction
+
+	•	The system shall allow admins to restrict access to a facility if they need to.
+
+FR07 - Facility Information Update
+
+	•	The system shall update the facilities information as needed by an admin.
+
+FR08 - Facility Information Deletion
+
+	•	The system shall delete the facilities information as needed by an admin.
+
+FR09 - Reservation Update
+
+	•	If a user has an active reservation and requests to update it, the system must check the availability of the facility and notify the user if it is possible to do so.
+
+FR10 - Date Limit Definition
+
+	•	The system shall define date limits to make reservations.
+
+FR11 - User Sign-Up
+
+	•	If it is a user’s first time using the web, the system shall allow the user to sign up.
+
+FR12 - Login Functionality
+
+	•	When accessing the system, users and admins shall log in.
+
+FR13 - User Status Verification
+
+	•	When a user completes the sign-up, the system shall verify the user’s status, determining whether they are part of the EAFIT community or not.
+
+FR14 - Reservation Limit
+
+	•	The system should limit reservations per user per week.
+
+FR15 - Profile Management
+
+	•	The system shall allow users to update their personal information, such as contact details and preferences, within their profile settings.
+
+FR16 - Payment for Non-Members
+
+	•	After a user logs in, the system shall allow non-members of the EAFIT community to pay for each reservation they make.
+
+FR17 - Data Review
+
+	•	The system could conduct a weekly review of important data which can be viewed by admins.
+
+FR18 - Feedback Submission
+
+	•	After a user completes a reservation, the system could allow users to submit feedback regarding their experience with the facilities and the reservation process.
+
+FR19 - Waitlist Management
+
+	•	The system could allow users to join a waitlist for facilities that are fully booked and notify them when a reservation becomes available.
+
+FR20 - Payment Receipt Generation
+
+	•	The system shall generate a payment receipt for each transaction made by non-members of the EAFIT community and send it to them via email.
+
 ## 3.3 Usability Requirements
 
 UR01 - Email Reminders
