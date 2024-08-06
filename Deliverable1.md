@@ -34,7 +34,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 	• a) Name of item: User Booking Interface
 
-	• b) Description of purpose: Allows users to view available facilities, initiate booking requests, and manage their reservations.
+	• b) Description of purpose: Allows users to view available facilities, start booking requests, and manage their reservations.
 
 	• c) Source of input or destination of output: Input from registered users via a web application; output includes booking confirmation and updates sent via email.
 
