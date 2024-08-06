@@ -23,6 +23,9 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ## 1.4 Definitions
 
+- EAFIT community: all individuals actively connected to the university, including undergraduate and graduate students, alumni, professors, administrative staff, collaborators, and others.
+
+
 # 2. References
 
 # 3. Specific Requirements
@@ -40,3 +43,5 @@ This project aims to develop a web application called SportsConnect, a solution 
 ## 3.6 Design Constraints
 
 # 4. Video
+
+
