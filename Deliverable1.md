@@ -34,7 +34,7 @@ The software will need take into account:
 * * Libraries: Web development frameworks like DJango for the frontend and Python for the backend.
 * * APIs: Integration with payment systems like PayPal.
 * Communications Interfaces:
-* *Methods: HTTPS for secure communication, WebSocket for real-time notifications.
+* * Methods: HTTPS for secure communication, WebSocket for real-time notifications.
 * Memory:
 * * RAM and Storage: Depends on the volume of users and transactions, estimated at 2 GB of RAM and 20 GB of storage to start.
 * Operations:
@@ -66,24 +66,24 @@ The software will need take into account:
 * Payment Gateway Integration:
 **  Integrate with online payment systems (e.g., PayPal, Stripe) to process payments securely.
 * Receipt Generation:
-* *Generate and email payment receipts to users after successful transactions.
+* * Generate and email payment receipts to users after successful transactions.
 4.  Notification System:
 * Confirmation Emails:
 ** Send email confirmations for reservations, modifications, and cancellations.
 * Reminders:
-* *Send reminders via email or SMS before the reservation time.
+* * Send reminders via email or SMS before the reservation time.
 * Alerts:
 ** Notify users of any changes in reservation status or facility availability.
 5. User Profile Management:
 * View and Edit Profile:
-* *Allow users to view and update their personal information.
+* * Allow users to view and update their personal information.
 * View Reservation History:
-* *Provide users with a history of their past reservations and payments.
+* * Provide users with a history of their past reservations and payments.
 * Change Password:
-* *Allow users to change their password for security purposes.
+* * Allow users to change their password for security purposes.
 6.  Admin Functions:
 * Facility Management:
-* *Add, edit, or remove sports facilities and their availability.
+* * Add, edit, or remove sports facilities and their availability.
 * User Management:
 ** View and manage user accounts.
 * Reservation Oversight:
