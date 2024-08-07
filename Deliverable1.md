@@ -28,8 +28,8 @@ The software will need take into account:
 * *  Visitors: Access through registration in the application and online payment system for reservations.
 * * Screens: Home page, reservation calendar, reservation form, payment screen.
 * Hardware Interfaces:
-**  Servers: University infrastructure or cloud services to run the application and store data.
-**  Devices: Compatible with computers, tablets, and smartphones.
+* *  Servers: University infrastructure or cloud services to run the application and store data.
+* *  Devices: Compatible with computers, tablets, and smartphones.
 * Software Interfaces:
 * * Libraries: Web development frameworks like DJango for the frontend and Python for the backend.
 * * APIs: Integration with payment systems like PayPal.
@@ -64,16 +64,16 @@ The software will need take into account:
 * * Allow users to change the details of their existing reservations.
 3.  Payment Processing (for Visitors):
 * Payment Gateway Integration:
-**  Integrate with online payment systems (e.g., PayPal, Stripe) to process payments securely.
+* *  Integrate with online payment systems (e.g., PayPal, Stripe) to process payments securely.
 * Receipt Generation:
 * * Generate and email payment receipts to users after successful transactions.
 4.  Notification System:
 * Confirmation Emails:
-** Send email confirmations for reservations, modifications, and cancellations.
+* * Send email confirmations for reservations, modifications, and cancellations.
 * Reminders:
 * * Send reminders via email or SMS before the reservation time.
 * Alerts:
-** Notify users of any changes in reservation status or facility availability.
+* * Notify users of any changes in reservation status or facility availability.
 5. User Profile Management:
 * View and Edit Profile:
 * * Allow users to view and update their personal information.
@@ -85,11 +85,11 @@ The software will need take into account:
 * Facility Management:
 * * Add, edit, or remove sports facilities and their availability.
 * User Management:
-** View and manage user accounts.
+* * View and manage user accounts.
 * Reservation Oversight:
-** View and manage all reservationsand assist users as needed.
+* * View and manage all reservationsand assist users as needed.
 * Reporting:
-** Generate reports on facility usage, user activity, and financial transactions.
+* * Generate reports on facility usage, user activity, and financial transactions.
 ### 1.3.3 User Characteristics
 
 ### 1.3.4 Limitations
