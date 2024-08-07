@@ -62,7 +62,50 @@ Configuration: Customization of the reservation system according to university p
 [BlockDiagram](https://app.eraser.io/workspace/x7ZUkEoKjh4DEnwOcuL1?origin=share)
 
 ### 1.3.2 Product Functions
-
+1. User Registration and Authentication:
+* Students:
+* * Register using university credentials.
+*  Visitors:
+* * Register by providing personal details.
+* * Authenticate using email and password.
+2. Reservation Management:
+* View Availability:
+* * Display available sports facilities and time slots.
+* * Create Reservation:
+* * Allow users to select a facility, date, and time for reservation.
+* * Handle conflicts and notify users of any availability issues.
+* Cancel Reservation:
+* * Enable users to cancel their reservations and free up the time slot for others.
+* * Modify Reservation:
+* * Allow users to change the details of their existing reservations.
+3.  Payment Processing (for Visitors):
+* Payment Gateway Integration:
+**  Integrate with online payment systems (e.g., PayPal, Stripe) to process payments securely.
+* Receipt Generation:
+* *Generate and email payment receipts to users after successful transactions.
+4.  Notification System:
+* Confirmation Emails:
+** Send email confirmations for reservations, modifications, and cancellations.
+* Reminders:
+* *Send reminders via email or SMS before the reservation time.
+* Alerts:
+** Notify users of any changes in reservation status or facility availability.
+5. User Profile Management:
+* View and Edit Profile:
+* *Allow users to view and update their personal information.
+* View Reservation History:
+* *Provide users with a history of their past reservations and payments.
+* Change Password:
+* *Allow users to change their password for security purposes.
+6.  Admin Functions:
+* Facility Management:
+* *Add, edit, or remove sports facilities and their availability.
+* User Management:
+** View and manage user accounts.
+* Reservation Oversight:
+** View and manage all reservationsand assist users as needed.
+* Reporting:
+** Generate reports on facility usage, user activity, and financial transactions.
 ### 1.3.3 User Characteristics
 
 ### 1.3.4 Limitations
