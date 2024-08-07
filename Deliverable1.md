@@ -43,6 +43,7 @@ Libraries: Web development frameworks like DJango for the frontend and Python fo
 APIs: Integration with payment systems like PayPal.
 
 e) Communications Interfaces:
+
 Methods: HTTPS for secure communication, WebSocket for real-time notifications.
 
 f) Memory:
