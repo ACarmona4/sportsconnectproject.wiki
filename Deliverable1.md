@@ -25,7 +25,7 @@ The software will need take into account:
 * * Data Format: JSON for data exchange with APIs.
 * User Interfaces:
 * * Students: Access through the university portal with university credentials authentication.
-* *  Visitors: Access through registration in the application and online payment system for reservations.
+* * Visitors: Access through registration in the application and online payment system for reservations.
 * * Screens: Home page, reservation calendar, reservation form, payment screen.
 * Hardware Interfaces:
 * *  Servers: University infrastructure or cloud services to run the application and store data.
@@ -49,7 +49,7 @@ The software will need take into account:
 1. User Registration and Authentication:
 * Students:
 * * Register using university credentials.
-*  Visitors:
+* Visitors:
 * * Register by providing personal details.
 * * Authenticate using email and password.
 2. Reservation Management:
