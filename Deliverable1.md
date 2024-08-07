@@ -15,6 +15,36 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ### 1.3.1 Product Perspective
 
+Relationship to Other Related Products:
+SportsConnect is an independent system specifically designed to manage the reservation of sports facilities at the university.The system must
+allow for efficient reservation of sports facilities, manage charges for visitors, and ensure flexible schedules to reservate the facilities.
+
+The software will need take into account:
+a) System Interfaces:
+Protocol: HTTPS to secure communication between the application and external services.
+Data Format: JSON for data exchange with APIs.
+b) User Interfaces:
+Students: Access through the university portal with university credentials authentication.
+Visitors: Access through registration in the application and online payment system for reservations.
+Screens: Home page, reservation calendar, reservation form, payment screen.
+c) Hardware Interfaces:
+Servers: University infrastructure or cloud services to run the application and store data.
+Devices: Compatible with computers, tablets, and smartphones.
+d) Software Interfaces:
+Libraries: Web development frameworks like DJango for the frontend and Python for the backend.
+APIs: Integration with payment systems like PayPal.
+e) Communications Interfaces:
+Methods: HTTPS for secure communication, WebSocket for real-time notifications.
+f) Memory:
+RAM and Storage: Depends on the volume of users and transactions, estimated at 2 GB of RAM and 20 GB of storage to start.
+g) Operations:
+Processes: Real-time reservation management, payment processing, sending confirmation notifications via email.
+Scheduled Tasks: Daily verification of space availability, generation of usage reports.
+h) Site Adaptation Requirements:
+Configuration: Customization of the reservation system according to university policies, integration with EAFIT's authentication system, and preferred payment systems.
+
+[BlockDiagram](https://app.eraser.io/workspace/x7ZUkEoKjh4DEnwOcuL1?origin=share)
+
 ### 1.3.2 Product Functions
 
 ### 1.3.3 User Characteristics
