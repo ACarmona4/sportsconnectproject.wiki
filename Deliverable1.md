@@ -43,7 +43,7 @@ The software will need take into account:
 * Site Adaptation Requirements:
 * * Configuration: Customization of the reservation system according to university policies, integration with EAFIT's authentication system, and preferred payment systems.
 
-[BlockDiagram](https://app.eraser.io/workspace/x7ZUkEoKjh4DEnwOcuL1?origin=share)
+[Block Diagram](https://app.eraser.io/workspace/x7ZUkEoKjh4DEnwOcuL1?origin=share)
 
 ### 1.3.2 Product Functions
 1. User Registration and Authentication:
