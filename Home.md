@@ -15,6 +15,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
    III. [Weekly 3 - 07/08/2024](./Week4)
 
+2. Retrospective
+
  
 # Activities 
 
