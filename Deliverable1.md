@@ -216,11 +216,11 @@ The code needs to be packaged and distributed securely, its communication to the
 
 ## 3.2 Functions
 
-***FR01 - Facility Creation***
+**FR01 - Facility Creation**
 
-The system shall allow admins to create the facilities for booking.
+• The system shall allow admins to create the facilities for booking.
 
-### FR02 - Availability Check
+**FR02 - Availability Check**
 
 • If a user initiates a booking request, then the system shall check the current availability of the facilities.
 
