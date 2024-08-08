@@ -15,7 +15,7 @@ This project aims to develop a web application called SportsConnect, a solution 
 
 ### 1.3.1 Product Perspective
 
-SportsConnect is an independent system specifically designed to manage the reservation of sports facilities at the university.The system must allow for efficient reservation of sports facilities, manage charges for visitors, and ensure flexible schedules to reservate the facilities.
+SportsConnect is an independent system specifically designed to manage the reservation of sports facilities at the university. The system must allow for efficient reservation of sports facilities, manage charges for visitors, and ensure flexible schedules to reservate the facilities.
 
 The software will need take into account:
 * System Interfaces:
