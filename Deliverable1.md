@@ -98,9 +98,6 @@ The intended users of the sports facilities reservation system encompass a diver
 The reservation system for sports facilities may face several limitations across different domains.
 Hardware limitations could affect performance, particularly in environments with limited server capacity or signal timing requirements that impact real-time updates. The system's interfaces to other applications, such as payment gateways or external calendars, could be constrained by compatibility and integration challenges. Parallel operation might be limited by the system’s ability to handle multiple concurrent requests without degrading performance. Quality requirements, including reliability, could be challenged by network instability or software bugs. Finally, physical and mental considerations must ensure the system is accessible to all users, including those with disabilities, without causing undue strain or complexity.
 
-## 1.4 Definitions
-
-EAFIT community: It refers to all individuals associated with the university, including undergraduate or graduate students, professors, alumni, staff members, among others.
 
 # 2. References
 
