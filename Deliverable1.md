@@ -248,7 +248,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 • The system shall delete the facilities information as needed by an admin.
 
-**FR09 - Reservation Update**
+**FR09 - Modify reservation**
 
 • If a user has an active reservation and requests to update it, the system must check the availability of the facility and notify the user if it is possible to do so.
 
