@@ -113,8 +113,9 @@ As long as the application starts with its basic functionality, it is expected t
 User surveys indicated that 80% of the people think that the reservation system should improve, the 60% affirms that have had an issue with the reservation system and 26.7% said it was related to poor information about the facilities and its availability, other 26.7% said that it was related to lack of schedules, 33.3% said the facility was on use when they came, last didn’t give further information about their problems. 
 
 
-       ## Supporting or background information that can help the readers of the SRS
+## Supporting or background information that can help the readers of the SRS
 The system will be developed based on web responsive application so people can access in either their phones or desktop devices, it will use a relational database to give it more scalability and enable it to handle big blocks of data, also it integration with their institutional email will let us give the user remainders and notifications.
+
 ## A description of the problems to be solved by the software
 The actual way of making reservations in the University is outdated since it requires a human to do it all manually, making it unflexible with the schedules, you may not know if the facility you are looking for is available before going to the university and asking for it, this makes the reservation system error prone, due its human dependency.
 ## Special packaging instructions for the code and the media to meet security, export,
