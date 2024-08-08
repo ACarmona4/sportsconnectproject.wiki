@@ -354,4 +354,7 @@ Hardware limitations could affect performance, particularly in environments with
 
 # 4. Video
 
+Watch the video to get to know the team and all about SportsConnect, from de main need, to the proposed solution to our problem and even our top 12 functional requirements.
+
+[Click here to watch the video]()
 
