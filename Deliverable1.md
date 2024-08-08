@@ -99,6 +99,7 @@ Hardware limitations could affect performance, particularly in environments with
 
 ## 1.4 Definitions
 
+EAFIT community: It refers to all individuals associated with the university, including undergraduate or graduate students, professors, alumni, staff members, among others.
 
 # 2. References
 
@@ -126,9 +127,9 @@ Hardware limitations could affect performance, particularly in environments with
 
 • i) Window formats/organization: Responsive design for desktop and mobile devices.
 
-• j) Data formats: 
+• j) Data formats: JSON for data exchange between the client and server, ensuring that user credentials, booking details (date, time, facility), and confirmation updates are structured and transmitted efficiently.
 
-• k) Command formats: 
+• k) Command formats: HTTP/HTTPS requests for performing actions like viewing availability, initiating bookings, and managing reservations. These requests will follow RESTful conventions.
 
 • l) End messages: Success or error messages displayed in-app and sent via email.
 
@@ -153,9 +154,9 @@ Hardware limitations could affect performance, particularly in environments with
 
 • i) Window formats/organization: Designed for desktop use with navigation panels and detailed views.
 
-• j) Data formats: 
+• j) Data formats: JSON for data exchange between the client and server, enabling the management of facility details, user access, and system configurations.
 
-• k) Command formats: 
+• k) Command formats: HTTP/HTTPS requests for performing actions like updating facility information, restricting access, and configuring system settings, following RESTful conventions.
 
 • l) End messages: Confirmation or error messages logged and displayed to admin.
 
@@ -179,9 +180,9 @@ Hardware limitations could affect performance, particularly in environments with
 
 • i) Window formats/organization: Mobile and desktop compatible with secure input fields.
 
-• j) Data formats: 
+• j) Data formats: JSON for data exchange between the client and the payment server, ensuring secure transmission of payment details and transaction confirmation.
 
-• k) Command formats: 
+• k) Command formats: HTTP/HTTPS requests for performing payment transactions, following RESTful conventions and ensuring secure data handling.
 
 • l) End messages: Payment success or failure notifications sent to user.
 
