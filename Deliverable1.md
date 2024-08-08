@@ -100,6 +100,31 @@ Hardware limitations could affect performance, particularly in environments with
 
 
 # 2. References
+# #  Input formats
+As one of the principal input formats we have the log-in system including the user and the password, a text box where you could search for space, the date and time where the user is expecting to use the space and some buttons to confirm the reservation or to cancel it.
+
+##  Output formats
+A log-in confirmation, showing facility availability, giving a booking confirmation, displaying date and time availability, notifications about the reservation and other relevant data.
+
+## Descriptions of cost analysis studies
+As long as the application starts with its basic functionality, it is expected to decrease long-term costs for the University of EAFIT, as they will not need a worker to spend all day making booking reservations. Additionally, it is expected to generate extra income for the university since it will allow external people to access the facility for a fee, making the booking system more profitable in the long term. Justifying the project costs.
+
+## Results of user surveys
+User surveys indicated that 80% of the people think that the reservation system should improve, the 60% affirms that have had an issue with the reservation system and 26.7% said it was related to poor information about the facilities and its availability, other 26.7% said that it was related to lack of schedules, 33.3% said the facility was on use when they came, last didn’t give further information about their problems. 
+
+
+       ## Supporting or background information that can help the readers of the SRS
+The system will be developed based on web responsive application so people can access in either their phones or desktop devices, it will use a relational database to give it more scalability and enable it to handle big blocks of data, also it integration with their institutional email will let us give the user remainders and notifications.
+## A description of the problems to be solved by the software
+The actual way of making reservations in the University is outdated since it requires a human to do it all manually, making it unflexible with the schedules, you may not know if the facility you are looking for is available before going to the university and asking for it, this makes the reservation system error prone, due its human dependency.
+## Special packaging instructions for the code and the media to meet security, export,
+## initial loading, or other requirements. The SRS should explicitly state whether or not
+## these information items are to be considered part of the requirements.
+The code needs to be packaged and distributed securely, its communication to the client should be encrypted, and the user credentials must always be checked out. The code must comply with software export regulations, including data export laws. The initial loading system needs to load all the initial data about the facilities including it schedule data and all the operations required to give that data, that includes the log-in system, and the data base.
+
+
+
+
 
 # 3. Specific Requirements
 
