@@ -294,7 +294,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR20 - Payment Receipt Generation**
 
-• The system shall generate a payment receipt for each transaction made by non-members of the EAFIT community and send it to them via email.
+     • The system shall generate a payment receipt for each transaction made by non-members of the EAFIT community and send it to them via email.
 
 ## 3.3 Usability Requirements
 
