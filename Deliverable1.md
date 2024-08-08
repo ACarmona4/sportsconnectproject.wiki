@@ -90,7 +90,10 @@ The software will need take into account:
 * * View and manage all reservationsand assist users as needed.
 * Reporting:
 * * Generate reports on facility usage, user activity, and financial transactions.
+
 ### 1.3.3 User Characteristics
+
+The intended groups of users for the sports facility reservation system are primarily composed of the EAFIT University community, including students, faculty, and staff, as well as external visitors. These users exhibit diverse characteristics that may influence the usability of the system. The educational level of users ranges from undergraduate students to faculty members with advanced degrees, necessitating an intuitive and easy-to-navigate system for all educational backgrounds. There is a wide range of experience among users, with students and younger faculty typically being more tech-savvy and familiar with digital interfaces, while some staff members and external visitors may have less experience with online reservation systems. Users will also have varying degrees of technical expertise; some will be highly proficient with technology, while others may require additional guidance and support. The interface should be user-friendly and provide clear instructions to accommodate users with lower technical skills. Additionally, the frequency of use will vary, with students and faculty who regularly engage in sports activities using the system frequently, whereas visitors might use it sporadically. The system should cater to both frequent and occasional users, providing a smooth experience for everyone. These characteristics must be considered during the design and development of the system to ensure it meets the needs of all users effectively, providing an accessible, intuitive, and reliable platform for booking sports facilities.
 
 ### 1.3.4 Limitations
 
