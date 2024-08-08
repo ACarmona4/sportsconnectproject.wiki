@@ -124,7 +124,7 @@ The system will be developed based on web responsive application so people can a
 **A description of the problems to be solved by the software**: 
 The actual way of making reservations in the University is outdated since it requires a human to do it all manually, making it unflexible with the schedules, you may not know if the facility you are looking for is available before going to the university and asking for it, this makes the reservation system error prone, due its human dependency.
 
-**Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements.**: 
+**Special packaging instructions for the code and the media to meet security, export, initial loading, or other requirements. The SRS should explicitly state whether or not these information items are to be considered part of the requirements**: 
 The code needs to be packaged and distributed securely, its communication to the client should be encrypted, and the user credentials must always be checked out. The code must comply with software export regulations, including data export laws. The initial loading system needs to load all the initial data about the facilities including it schedule data and all the operations required to give that data, that includes the log-in system, and the data base.
 
 
