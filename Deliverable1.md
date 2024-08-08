@@ -100,7 +100,7 @@ Hardware limitations could affect performance, particularly in environments with
 
 
 # 2. References
-# #  Input formats
+##  Input formats
 As one of the principal input formats we have the log-in system including the user and the password, a text box where you could search for space, the date and time where the user is expecting to use the space and some buttons to confirm the reservation or to cancel it.
 
 ##  Output formats
