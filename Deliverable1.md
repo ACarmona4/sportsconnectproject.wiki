@@ -234,15 +234,15 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR05 - Access Restriction**
 
-• The system shall allow admins to restrict access to a facility if they need to.
+• The system shall provide admins with the ability to restrict access to a facility if they need to.
 
 **FR06 - Facility Information Update**
 
-• The system shall update the facilities information as needed by an admin.
+• The system shall provide admins with the ability to update the facilities information as needed.
 
 **FR07 - Facility Information Deletion**
 
-• The system shall delete the facilities information as needed by an admin.
+• If a user has an active reservation and requests to update it, the system must check the availability of the facility and then provide the user with the ability to do so.
 
 **FR08 - Modify a reservation**
 
@@ -254,7 +254,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR10 - User Sign-Up**
 
-• If it is a user’s first time using the web, the system shall allow the user to sign up.
+• If it is a user's first time using the web, the system shall provide the user with the ability to sign up.
 
 **FR11 - Login Functionality**
 
