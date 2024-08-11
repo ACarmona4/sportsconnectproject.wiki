@@ -258,31 +258,31 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR11 - Login Functionality**
 
-• When accessing the system, users and admins shall log in.
+• Before accessing the system, the system shall provide users and admins with the ability to log in.
 
 **FR12 - User Status Verification**
 
-• When a user completes the sign-up, the system shall verify the user’s status, determining whether they are part of the EAFIT community or not.
+• If a user completes the sign-up, then the system shall verify the user's status, determining whether they are part of the EAFIT community or not. 
 
 **FR13 - Reservation Limit**
 
-• The system should limit reservations per user per week.
+• The system should be able to limit the number of reservations made by a user per week.
 
 **FR14 - Profile Management**
 
-• The system shall allow users to update their personal information, such as contact details and preferences, within their profile settings.
+• The system shall provide users with the ability to update their personal information, such as contact details and preferences, within their profile settings.
 
 **FR15 - Reservation History**
 
-• The system shall provide users with the ability to access to their reservation history, allowing them to view past and upcoming bookings.
+• The system shall provide users with the ability to access their reservation history, allowing them to view past and upcoming bookings.
 
 **FR16 - Payment for Non-Members**
 
-• After a user logs in, the system shall allow non-members of the EAFIT community to pay for each reservation they make.
+• After a user log in, the system shall provide non-members of the EAFIT community with the ability to pay for each reservation they make. 
 
 **FR17 - Data Review**
 
-• The system could conduct a weekly review of important data which can be viewed by admins.
+• The system could provide the admins with the ability to access a weekly review of relevant information.
 
 **FR18 - Email Reminders**
 
@@ -290,21 +290,21 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR19 - Waitlist Management**
 
-• The system could allow users to join a waitlist for facilities that are fully booked and notify them when a reservation becomes available.
+• The system could provide users with the ability to join a waitlist for facilities that are fully booked.
 
 **FR20 - Payment Receipt Generation**
 
-• The system shall generate a payment receipt for each transaction made by non-members of the EAFIT community and send it to them via email.
+• If a non-member of  EAFIT completes a payment, the system shall be able to generate a payment receipt towards them and send it via email. 
 
 ## 3.3 Usability Requirements
 
 **UR01 - Feedback Submission**
 
-• After a user completes a reservation, the system could allow users to submit feedback regarding their experience with the facilities and the reservation process.
+• After a user completes a reservation, the system could provide users with the ability to submit feedback regarding their experience with the facilities and the reservation process.
 
 **UR02 - Facility Availability Notifications**
 
-• The system could notify users of the availability of facilities of interest via email.
+• The system could notify users about the availability of facilities of interest via email.
 
 **UR03 - Filtering Options**
 
@@ -312,7 +312,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **UR04 - Notification Preferences**
 
-• The system could allow users to customize their notification preferences for receiving updates about reservations, cancellations, and facility availability.
+• The system could provide users with the ability to customize their notification preferences for receiving updates about reservations, cancellations, and facilities availability.
 
 **UR05 - User-Friendly Interface Design**
 
