@@ -250,7 +250,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR09 - Date Limit Definition**
 
-• The system shall define date limits to make reservations.
+• The system shall define date limits to make reservations, up to 7 days in advance.
 
 **FR10 - User Sign-Up**
 
