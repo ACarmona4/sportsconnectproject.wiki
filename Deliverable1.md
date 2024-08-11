@@ -218,7 +218,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR01 - Facility Creation**
 
-• The system shall allow admins to create the facilities for booking.
+• The system shall provide admins with the ability to create the facilities for booking
 
 **FR02 - Availability Check**
 
@@ -226,55 +226,55 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR03 - Reservation Confirmation**
 
-• When the availability of a space is confirmed, the system shall make the reservation for the facility the user selected.
+• When the availability of a space is confirmed, the system shall provide the user with the ability to make a reservation for the facility selected.
 
 **FR04 - Cancellation Request**
 
-• If a user has an active reservation and requests to cancel it, the system shall cancel the reservation made by that user.
+• If a user has an active reservation and requests to cancel it, the system shall provide the user with the ability to cancel the reservation.
 
-**FR05 - Reservation History**
-
-• The system shall provide users with access to their reservation history, allowing them to view past and upcoming bookings.
-
-**FR06 - Access Restriction**
+**FR05 - Access Restriction**
 
 • The system shall allow admins to restrict access to a facility if they need to.
 
-**FR07 - Facility Information Update**
+**FR06 - Facility Information Update**
 
 • The system shall update the facilities information as needed by an admin.
 
-**FR08 - Facility Information Deletion**
+**FR07 - Facility Information Deletion**
 
 • The system shall delete the facilities information as needed by an admin.
 
-**FR09 - Modify a reservation**
+**FR08 - Modify a reservation**
 
 • If a user has an active reservation and requests to update it, the system must check the availability of the facility and notify the user if it is possible to do so.
 
-**FR10 - Date Limit Definition**
+**FR09 - Date Limit Definition**
 
 • The system shall define date limits to make reservations.
 
-**FR11 - User Sign-Up**
+**FR10 - User Sign-Up**
 
 • If it is a user’s first time using the web, the system shall allow the user to sign up.
 
-**FR12 - Login Functionality**
+**FR11 - Login Functionality**
 
 • When accessing the system, users and admins shall log in.
 
-**FR13 - User Status Verification**
+**FR12 - User Status Verification**
 
 • When a user completes the sign-up, the system shall verify the user’s status, determining whether they are part of the EAFIT community or not.
 
-**FR14 - Reservation Limit**
+**FR13 - Reservation Limit**
 
 • The system should limit reservations per user per week.
 
-**FR15 - Profile Management**
+**FR14 - Profile Management**
 
 • The system shall allow users to update their personal information, such as contact details and preferences, within their profile settings.
+
+**FR15 - Reservation History**
+
+• The system shall provide users with the ability to access to their reservation history, allowing them to view past and upcoming bookings.
 
 **FR16 - Payment for Non-Members**
 
