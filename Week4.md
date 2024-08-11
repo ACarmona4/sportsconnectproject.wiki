@@ -6,4 +6,4 @@ Weekly #3
 
 • Miguel Alejandro Gómez: This week I worked on Deliverable 1 specifically on the references, and the video. Finally I contributed to the final review of the deliverable. Next week, I will focus on the principle requirements of the project. The principle obstacles were related to understading some points of the SRS.
 
-• Santiago Rodríguez: This week i was working on Deliverable 1, I was focused on the product perspective and product functons. Also i was in the making of the final review of this first deliverable. Next week, i will focus on start the development of the requirements for the Sprint 1.
+• Santiago Rodríguez: This week i was working on Deliverable 1, I was focused on the product perspective and product functions. Also i was in the making of the final review of this first deliverable. Next week, i will focus on start the development of the requirements for the Sprint 1.
