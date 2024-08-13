@@ -222,7 +222,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR02 - Availability Check**
 
-• If a user initiates a booking request, then the system shall check the current availability of the facilities.
+• The system shall provide users with the ability to check the available hours for booking each facility.
 
 **FR03 - Reservation Confirmation**
 
