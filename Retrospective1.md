@@ -1,1 +1,7 @@
 Retrsopective 1:
+
+In this sprint, the team felt very comfortable with each other, and teamwork flowed smoothly, which made the entire documentation and development process of our project easier. As a team, we are aware of how essential good communication is, so we want to maintain this for the rest of the project. Additionally, having clear objectives for each sprint greatly helped us to have a more organized and clean workflow. Moreover, all team members acknowledge our team’s autonomy, which we are confident will continue to help us throughout the rest of the project.
+
+We are also aware that there is always room for improvement, so for this sprint, we want to improve communication with the monitor and the teacher. Often, we hesitated to ask questions that we were unsure about, but we know that this communication is crucial in the learning process. Similarly, we recognize that as a team, we need to improve a bit in managing Git and GitHub, as it often caused confusion, which delayed the project’s development.
+
+In conclusion of this first sprint, the team feels well-positioned for the upcoming sprints and is capable of recognizing its strengths and weaknesses. Therefore, in the following deliveries, we will strive for much cleaner and optimized work to achieve the results in a more efficient way.
