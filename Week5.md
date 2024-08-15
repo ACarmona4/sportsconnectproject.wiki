@@ -1,6 +1,6 @@
 Weekly #4
 
-• Sebastián Acevedo: This week I focused on my backlog objectives, which are based on working on the reservation cancellation system in the views.py part, and merging it with the frontend of the home.html template. Next week I will work with my team on the backlog objectives and continue advancing the project. The biggest challenge was merging the frontend html/JS part which I have no knowledge of, with the backend.
+• Sebastián Acevedo: This week I focused on my backlog objectives, which are based on working on the reservation cancellation system in the views.py part, and merging it with the frontend of the home.html template. Next week I will work with my team on the backlog objectives and continue advancing the project. The biggest challenge was merging the frontend html/JS part which I have no knowledge of, with the backend, and studying to get a little bit more knowledge of Django.
 
 • Alejandro Carmona: This week I focused on developing the two requirements assigned to me (FR02 and FR09). I also supported the team in testing and various stages of development, as well as completing the required documentation for this delivery. Next week, I will focus on planning the next sprint and providing feedback with the team. The biggest challenge this week was gaining a deeper understanding of Django, but I was able to overcome it, and everything went smoothly.
 
