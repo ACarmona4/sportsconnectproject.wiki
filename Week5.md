@@ -7,6 +7,4 @@ Weekly #4
 • Miguel Alejandro Gómez: This week, I mainly worked on the core functionalities of the Sprint 1 requirements. I focused on the models that allow admins to create and delete facilities and reservations. Next week, I am going to work on improving and debugging some of the code delivered in the first sprint. Some of the main obstacles were understanding certain features of Django and implementing some functionalities.
 
 
-Let me know if you'd like any further adjustments!
-
 • Santiago Rodríguez: 
