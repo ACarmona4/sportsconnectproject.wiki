@@ -1,4 +1,4 @@
-Weekly #1
+# Weekly #1
 
 • Sebastián Acevedo:
 Last week, the project development proceeded with each team member presenting their project ideas and collaborating to choose one that could enhance the applications we wanted for the project. Once the project theme was chosen, my work that week focused on the Target Groups and Needs sections of the Vision Board. This week, my goal is to specify the proposed requirements and make the necessary adjustments to further refine them. There were no obstacles.
