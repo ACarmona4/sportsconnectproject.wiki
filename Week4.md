@@ -1,4 +1,4 @@
-Weekly #3 
+# Weekly #3 
 
 • Sebastián Acevedo: This week I was working on deliverable 1, in which I focused on the introduction part with the user characteristics and limitations, and the requirements specifications part, with the functions, Logical Database Requirements and Design Constraints. Next week I will focus on the requirements assigned to me in the backlog part and make the program, and make the spitch of the first sprint.
 
