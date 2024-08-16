@@ -1,4 +1,4 @@
-# Retrsopective 1:
+# Retrospective 1:
 
 In this sprint, the team felt very comfortable with each other, and teamwork flowed smoothly, which made the entire documentation and development process of our project easier. As a team, we are aware of how essential good communication is, so we want to maintain this for the rest of the project. Additionally, having clear objectives for each sprint greatly helped us to have a more organized and clean workflow. Moreover, all team members acknowledge our team’s autonomy, which we are confident will continue to help us throughout the rest of the project.
 
