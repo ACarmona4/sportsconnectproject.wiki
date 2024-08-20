@@ -33,3 +33,5 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 4. [Requirements Specification](https://eafit-my.sharepoint.com/:x:/g/personal/acarmonas_eafit_edu_co/ETG_oopgDZhAizpRuA8_m0cBfrHX9Gi7yw6Peg7OEqaimg?e=pckUN8)
 
+5. [High Level Diagram](https://miro.com/welcomeonboard/dUFUVU5Zc0Z3T0xlS2k5QmlDdVpRV0tVZkNRczJkZ2EyZloza21KdWFnY21PTDhkTU1XdzJmMks0NUEwSW5hZnwzNDU4NzY0NTk2NjYzNDYzMDk1fDI=?share_link_id=376310512139)
+
