@@ -4,4 +4,4 @@
 
 • Miguel Alejandro Gómez: This week I worked on improving the code quality based on the feedback given by the teacher. Next week, I will focus on distributing the new requirements for sprint 2 with the team. No significant issues were encountered.
 
-• Santiago Rodríguez: This week i was working on the user creation and the improving of the first aproximation of the code
+• Santiago Rodríguez: This week i was working on the user creation and the improving of the first aproximation of the code. Next week i will continue With the user creation and managment 
