@@ -3,6 +3,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 # Deliverables
 
 1. [Deliverable 1: Project definition and Software Requirements Specification](./Deliverable1)
+
+2. [Deliverable 2: Solution design + Functionality preview](./Deliverable2)
  
 
 # Reports
