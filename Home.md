@@ -41,3 +41,5 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 5. [High Level Diagram](https://miro.com/welcomeonboard/dUFUVU5Zc0Z3T0xlS2k5QmlDdVpRV0tVZkNRczJkZ2EyZloza21KdWFnY21PTDhkTU1XdzJmMks0NUEwSW5hZnwzNDU4NzY0NTk2NjYzNDYzMDk1fDI=?share_link_id=376310512139)
 
+6. [Component, Data & Release Diagrams](./Diagrams)
+
