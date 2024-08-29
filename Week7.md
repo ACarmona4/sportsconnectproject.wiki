@@ -6,7 +6,7 @@
 
 ### What are you going to do next week?
 
-### Is there any problem?
+### Was there any problem?
 
 ## Alejandro Carmona
 
@@ -16,7 +16,7 @@ Last week I focused on understanding the current state of the project and planni
 ### What are you going to do next week?
 Next week I will star developing my part of the project, focusing on the availability of the facilities. 
 
-### Is there any problem?
+### Was there any problem?
 This week there were no issues at all.
 
 ## Miguel Alejandro Gómez 
@@ -25,7 +25,7 @@ This week there were no issues at all.
 
 ### What are you going to do next week?
 
-### Is there any problem?
+### Was there any problem?
 
 ## Santiago Rodríguez
 
@@ -33,4 +33,4 @@ This week there were no issues at all.
 
 ### What are you going to do next week?
 
-### Is there any problem?
+### Was there any problem?
