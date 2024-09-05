@@ -31,7 +31,10 @@ Not at all.
 ## Santiago Rodríguez
 
 ### What did you do last week?
+I finished the first verson of the user management component 
 
 ### What are you going to do next week?
+I will focus on the refactor of some of the functions of the reservation component
 
 ### Was there any problem?
+There were not any problem
