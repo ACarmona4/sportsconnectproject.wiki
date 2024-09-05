@@ -22,11 +22,13 @@ Not at all.
 ## Miguel Alejandro Gómez 
 
 ### What did you do last week?
+Last week, I worked on improving some of the model fields for our reservation system due to its inefficiency. I also worked on the data model with Alejandro and discussed some important features with my teammates.
 
 ### What are you going to do next week?
+Next week, I will focus mostly on the requirements that were assigned to me.
 
 ### Was there any problem?
-
+I got some problems at implementing some of the changes to the model.
 
 ## Santiago Rodríguez
 
