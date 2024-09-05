@@ -1,8 +1,12 @@
 # 1. Architecture & Data
 
 ## 1.1 Deployment Diagram
+![DeploymentDiagram](https://github.com/user-attachments/assets/b08528da-bae6-4f9f-b031-4ae44ade9aff)
+Access Link: [Deployment Diagram](https://drive.google.com/file/d/13LpMRbCOSo2U3sw0QM4Qes2LfQ2SdAOY/view?usp=drive_link)
 
 ## 1.2 Component Diagram
+![componentDiagram](https://github.com/user-attachments/assets/8f67fce1-6e61-4a20-b081-ad2b0d4fa65f)
+Access Link: [Component Diagram](https://drive.google.com/file/d/1rG2XeR3iqgXRJmMUAB1XRMSFueOVCMiz/view?usp=drive_link)
 
 ## 1.3 Data Model
 ![Deliverable2_DataModel](https://github.com/user-attachments/assets/23ee67e3-daa1-4d51-a528-dcdebdefcbfd)
