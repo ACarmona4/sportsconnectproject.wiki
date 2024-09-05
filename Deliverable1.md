@@ -242,7 +242,7 @@ The code needs to be packaged and distributed securely, its communication to the
 
 **FR07 - Facility Information Deletion**
 
-• If a user has an active reservation and requests to update it, the system must check the availability of the facility and then provide the user with the ability to do so.
+• IThe system shall provide admins with the ability to delete the facilities information as needed.
 
 **FR08 - Modify a reservation**
 
