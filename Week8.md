@@ -1,0 +1,37 @@
+# Weekly 7 - 04/09/24
+
+## Sebastián Acevedo
+
+### What did you do last week?
+
+### What are you going to do next week?
+
+### Was there any problem?
+
+## Alejandro Carmona
+
+### What did you do last week?
+This week I focused on developing the deliverable 2, I worked on the data model and helped my team members to develop the component model. Also as a team we discussed several topics about the development that we will develop soon.
+
+### What are you going to do next week?
+Next week I will finish the mockups and start coding the requirement that was assigned to me.
+
+### Was there any problem?
+Not at all.
+
+## Miguel Alejandro Gómez 
+
+### What did you do last week?
+
+### What are you going to do next week?
+
+### Was there any problem?
+
+
+## Santiago Rodríguez
+
+### What did you do last week?
+
+### What are you going to do next week?
+
+### Was there any problem?
