@@ -16,5 +16,6 @@ Access link: [Data Model](https://drive.google.com/file/d/17L-dWXmQcJb3CGrtWNSDY
 # 2. Mockups
 
 # 3. Repository
+Here is the link to where you can find the development of the project. Also follow the instructions on the README file so you can run the code -> https://github.com/ACarmona4/sportsconnectproject
 
 # 4. Video
