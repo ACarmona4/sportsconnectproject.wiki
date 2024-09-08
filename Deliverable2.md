@@ -15,6 +15,28 @@ Access link: [Data Model](https://drive.google.com/file/d/17L-dWXmQcJb3CGrtWNSDY
 
 # 2. Mockups
 
+## Home page user view
+![HomepageNormalUser](https://github.com/user-attachments/assets/2d62af0c-3ffd-461c-b583-9a5edd16b260)
+
+## Home page admin view
+![HomePageAdmin](https://github.com/user-attachments/assets/c2f0556e-136b-42dd-bb14-4848db1e0974)
+
+## Register
+![Registro](https://github.com/user-attachments/assets/f234136e-07e0-4eea-91d2-0b5535ab0e2f)
+
+## Log-In
+![LogIn](https://github.com/user-attachments/assets/f9636246-9397-43bd-b0c3-511405fbb484)
+
+## Stats
+![Estadisticas](https://github.com/user-attachments/assets/a1a4e1e8-6edd-419d-9b92-e988af7c7f68)
+
+## History
+![Historial](https://github.com/user-attachments/assets/8a9eff9b-0b92-4e53-aa3c-355634dd14c7)
+
+## Edit profile
+![Perfil](https://github.com/user-attachments/assets/2b2f48dd-d059-4882-a60e-31927bf6d0b2)
+
+
 # 3. Repository
 Here is the link to where you can find the development of the project. Also follow the instructions on the README file so you can run the code -> https://github.com/ACarmona4/sportsconnectproject
 
