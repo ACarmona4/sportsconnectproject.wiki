@@ -41,3 +41,4 @@ Access link: [Data Model](https://drive.google.com/file/d/17L-dWXmQcJb3CGrtWNSDY
 Here is the link to where you can find the development of the project. Also follow the instructions on the README file so you can run the code -> https://github.com/ACarmona4/sportsconnectproject
 
 # 4. Video
+Watch the video to get to know the current state of our project and understanding every issue we are trying to solve. [Click here to watch the video](https://www.youtube.com/watch?v=N6cpUT7mxj8)
