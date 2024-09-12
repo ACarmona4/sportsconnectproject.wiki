@@ -19,12 +19,13 @@
 ## Miguel Alejandro Gómez 
 
 ### What did you do last week?
+Last week, I concentrated on fulfilling the requirement for a reservation history feature. This involved creating a template that allows users to access and view their past reservations in a clear and understandable way. Additionally, I worked on several side quests related to the project to enhance our overall solution 
 
 ### What are you going to do next week?
-
+Next week, I will focus on tasks aimed at scaling our application. This includes implementing new front-end features and refining our code for improved efficiency and maintainability.
 
 ### Was there any problem?
-
+Not problems were encountered during the last week.
 
 ## Santiago Rodríguez
 
