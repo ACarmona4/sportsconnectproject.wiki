@@ -35,9 +35,11 @@ Not problems were encountered during the last week.
 ## Santiago Rodríguez
 
 ### What did you do last week?
-
+I was correcting some details from de user managment component
 
 ### What are you going to do next week?
-
+I gonna start to modify the admin view for do easier to use for the user of this view
 
 ### Was there any problem?
+
+Not problems during this week
