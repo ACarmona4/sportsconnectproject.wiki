@@ -12,9 +12,14 @@
 
 ### What did you do last week?
 
+Last week I developed the requirement that was assigned to me, specifically about limiting the reservations per user; also worked on connecting each reservation with an user.
+
 ### What are you going to do next week?
 
+Next week I will talk to the team and start to plan the next sprint.
+
 ### Was there any problem?
+Some minor problems with git, but nothing too serius.
 
 ## Miguel Alejandro Gómez 
 
