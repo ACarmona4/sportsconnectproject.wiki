@@ -3,10 +3,13 @@
 ## Sebastián Acevedo
 
 ### What did you do last week?
+Last week I did the Deployment and Model diagram for the 2nd deliverable and helped in the videomaking for that same deliverable.
 
 ### What are you going to do next week?
+Next week I'll focus on the development of the requirements assigned to me by the team for the SPRINT 02, and in improving requirements that aren't fully complete at this point.
 
 ### Was there any problem?
+There was minor problems in the development of the diagrams but only theorical.
 
 ## Alejandro Carmona
 
