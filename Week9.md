@@ -3,10 +3,13 @@
 ## Sebastián Acevedo
 
 ### What did you do last week?
+Last week I worked on the development of the assigned requirements for the second Sprint, also improving the application of requirements already done in previous Sprints.
 
 ### What are you going to do next week?
+Next week i'll focus on the making of the next deliverable, or workshop assigned in class. As well in assigning the requirements to each member of the team for the third sprint. 
 
 ### Was there any problem?
+There was some errors with a broken file in merging but already solved.
 
 ## Alejandro Carmona
 
