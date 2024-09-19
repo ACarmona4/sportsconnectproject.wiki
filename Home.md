@@ -27,6 +27,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
    VIII. [Weekly 8 - 11/09/2024](./Week9)
 
+   IX. [Weekly 9 - 19/09/2024](./Week10)
+
 
 
 2. Retrospective
