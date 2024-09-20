@@ -35,8 +35,8 @@ No.
 ## Santiago Rodríguez
 
 ### What did you do last week?
-
+Last week we were planning what things we will do in the third sprint to continue with the development
 ### What are you going to do next week?
-
+I will focus in the admin page
 ### Was there any problem?
-
+Not problems during the last week
