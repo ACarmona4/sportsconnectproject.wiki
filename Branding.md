@@ -2,6 +2,7 @@
 
 ## Logo y Slogan
 **Slogan:** Conecta con el deporte
+
 ![WhatsApp Image 2024-09-26 at 11 42 49 AM](https://github.com/user-attachments/assets/89221caa-21e4-412d-aa7e-b345410d4280)
 
 ## Paleta de colores
