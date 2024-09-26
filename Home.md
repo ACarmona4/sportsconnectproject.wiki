@@ -52,3 +52,5 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 6. [Component, Data & Release Diagrams](./Diagrams)
 
+7. [Branding: Logo and Slogan](./Branding)
+
