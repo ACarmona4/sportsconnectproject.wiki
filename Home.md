@@ -29,6 +29,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
    IX. [Weekly 9 - 19/09/2024](./Week10)
 
+   X. [Weekly 10 - 26/09/2024](./Week11)
+
 
 
 2. Retrospective
