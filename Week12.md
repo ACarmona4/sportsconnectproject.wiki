@@ -1,4 +1,4 @@
-# Weekly 10 - 26/09/24
+# Weekly 12 - 02/10/24
 
 ## Sebastián Acevedo
 
