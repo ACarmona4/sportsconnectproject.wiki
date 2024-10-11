@@ -13,27 +13,27 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
 1. Weekly Meetings
 
-   I. [Weekly 1 - 24/07/2024](./Week2)
+     I. [Weekly 1 - 24/07/2024](./Week2)
 
-   II. [Weekly 2 - 31/07/2024](./Week3)
+    II. [Weekly 2 - 31/07/2024](./Week3)
 
    III. [Weekly 3 - 07/08/2024](./Week4)
 
-   IV. [Weekly 4 - 15/08/2024](./Week5)
+    IV. [Weekly 4 - 15/08/2024](./Week5)
 
-   V. [Weekly 5 - 21/08/2024](./Week6)
+     V. [Weekly 5 - 21/08/2024](./Week6)
 
-   VI. [Weekly 6 - 28/08/2024](./Week7)
+    VI. [Weekly 6 - 28/08/2024](./Week7)
 
    VII. [Weekly 7 - 04/09/2024](./Week8)
 
-   VIII. [Weekly 8 - 11/09/2024](./Week9)
+  VIII. [Weekly 8 - 11/09/2024](./Week9)
 
-   IX. [Weekly 9 - 19/09/2024](./Week10)
+    IX. [Weekly 9 - 19/09/2024](./Week10)
 
-   X. [Weekly 10 - 26/09/2024](./Week11)
+     X. [Weekly 10 - 26/09/2024](./Week11)
 
-   XI. [Weekly 11 - 02/10/2024](./Week12)
+    XI. [Weekly 11 - 02/10/2024](./Week12)
 
    XII. [Weekly 12 - 09/10/2024](./Week13)
 
@@ -43,7 +43,7 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
    I. [Retrospective 1](./Retrospective1)
  
-   II. [Retrospective 2](./Retrospective2)
+  II. [Retrospective 2](./Retrospective2)
 
  
 # Activities 
