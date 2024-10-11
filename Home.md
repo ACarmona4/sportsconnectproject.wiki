@@ -35,6 +35,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
    XI. [Weekly 11 - 02/10/2024](./Week12)
 
+   XII. [Weekly 12 - 09/10/2024](./Week13)
+
 
 
 2. Retrospective
