@@ -14,7 +14,7 @@ Access link: [Data Model](https://drive.google.com/file/d/17L-dWXmQcJb3CGrtWNSDY
 [Click here](https://github.com/ACarmona4/sportsconnectproject) to access our repository. There you will find all the documentation and details about the development of the project.
 
 # 4. Video
-[Click here](https://youtu.be/yCaXLH5KPVM) to watch the video about the development of this sprint. You can get to know the team and different details about SportsConnect!
+[Click here](https://youtu.be/3N2cyMNZQsQ) to watch the video about the development of this sprint. You can get to know the team and different details about SportsConnect!
 
 
 
