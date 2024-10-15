@@ -1,7 +1,7 @@
 # 1. Architecture & Data
 
 ## 1.1 Deployment Diagram
-![DeploymentDiagram](https://github.com/user-attachments/assets/b08528da-bae6-4f9f-b031-4ae44ade9aff)
+![DeploymentDiagram](https://github.com/user-attachments/assets/64450711-e9d1-48b1-9d4c-de531cfb582c)
 Access Link: [Deployment Diagram](https://drive.google.com/file/d/13LpMRbCOSo2U3sw0QM4Qes2LfQ2SdAOY/view?usp=drive_link)
 
 ## 1.2 Component Diagram
