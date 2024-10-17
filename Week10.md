@@ -1,9 +1,8 @@
 # Weekly 9 - 19/09/24
 
 ## Sebastián Acevedo
-
 ### What did you do last week?
-
+Last week I planned with the team about the assignment of requirements for the next sprint 
 ### What are you going to do next week?
 
 ### Was there any problem?
