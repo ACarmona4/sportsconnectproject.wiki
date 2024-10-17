@@ -3,7 +3,7 @@
 ## Sebastián Acevedo
 
 ### What did you do last week?
-Last week I worked on the branding of the product, I did the logo and chose the color palette. Also we as a team defined based on the current project the requirements we're going to implement in this third sprint.
+Last week I worked on the branding of the product, I chose the color palette and started the development of the logo. Also we as a team defined based on the current project the requirements we're going to implement in this third sprint.
 ### What are you going to do next week?
 Next week I;ll work on my requirements and improve some previous requirements of the backlog.
 ### Was there any problem?
