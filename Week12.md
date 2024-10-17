@@ -3,9 +3,9 @@
 ## Sebastián Acevedo
 
 ### What did you do last week?
-
+Last week I worked on the branding of the product, I did the logo and chose the color palette. Also we as a team defined based on the current project the requirements we're going to implement in this third sprint
 ### What are you going to do next week?
-
+Next week 
 ### Was there any problem?
 
 ## Alejandro Carmona
