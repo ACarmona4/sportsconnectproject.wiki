@@ -3,11 +3,11 @@
 ## Sebastián Acevedo
 
 ### What did you do last week?
-
+I did the requirements assigned to me in the backlog, add a couple of features to the program, make some adjustments for the logo and do the component diagram and deployment diagram corrections.
 ### What are you going to do next week?
-
+Next week I'll plan with the team of the requirements for next sprint based on the results for this third sprint presentation.
 ### Was there any problem?
-
+no.
 ## Alejandro Carmona
 
 ### What did you do last week?
