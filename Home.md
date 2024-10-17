@@ -47,6 +47,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
  
    II. [Retrospective 2](./Retrospective2)
 
+   III. [Retrospective 3](./Retrospective3)
+
  
 # Activities 
 
