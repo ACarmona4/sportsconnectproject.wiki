@@ -22,11 +22,13 @@ Some minor problems understanding the Gmail API.
 ## Miguel Alejandro Gómez 
 
 ### What did you do last week?
+Last week I worked on my requirement for this sprint, specifically on adding a new functionality to let users update their reservations, also I worked on some requirements of the next sprint, that are currently working but in a primitive state.
 
 ### What are you going to do next week?
+Next week I will continue working on the next sprint requirements and in fixing any problem that may be encountered.
 
 ### Was there any problem?
-
+It was a challenge to understand some of the librarys we wanted to use.
 
 ## Santiago Rodríguez
 
