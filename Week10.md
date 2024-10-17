@@ -2,11 +2,11 @@
 
 ## Sebastián Acevedo
 ### What did you do last week?
-Last week I planned with the team about the assignment of requirements for the next sprint 
+Last week I planned with the plan for the next sprint.
 ### What are you going to do next week?
-
+Next week I'll present to the teacher the worked so far and based in that do corrections and plan the assignment of requirement with the team.
 ### Was there any problem?
-
+no.
 ## Alejandro Carmona
 
 ### What did you do last week?
