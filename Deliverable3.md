@@ -18,7 +18,7 @@ Access link: [Data Model](https://drive.google.com/file/d/17L-dWXmQcJb3CGrtWNSDY
 ![logo](https://github.com/user-attachments/assets/4946ba73-b5f2-4534-a75e-d2080a4bc79c)
 
 ### 2.2 Slogan
-**CONECTA CON EL DEPORTE**
+**EL DEPORTE NOS CONECTA**
 
 ### 2.3 Color Palette
 ![SportsConnect_ColorsPalette](https://github.com/user-attachments/assets/f017e78d-64b0-4a50-8e43-8d700790f06e)
