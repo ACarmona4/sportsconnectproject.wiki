@@ -5,7 +5,7 @@
 Access Link: [Deployment Diagram](https://drive.google.com/file/d/13LpMRbCOSo2U3sw0QM4Qes2LfQ2SdAOY/view?usp=drive_link)
 
 ## 1.2 Component Diagram 
-![componentDiagram](https://github.com/user-attachments/assets/79acf2cf-d296-4bd5-a5ef-b191910bffc4)
+![componentDiagram](https://github.com/user-attachments/assets/be1beb7a-9d5a-48f1-8bef-df2b2d29b023)
 Access Link: [Component Diagram](https://drive.google.com/file/d/1rG2XeR3iqgXRJmMUAB1XRMSFueOVCMiz/view?usp=drive_link)
 
 ## 1.3 Data Model
