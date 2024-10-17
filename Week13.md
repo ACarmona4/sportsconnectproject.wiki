@@ -3,11 +3,11 @@
 ## Sebastián Acevedo
 
 ### What did you do last week?
-
+I started the development of the requirements and finished the branding of the product doing the logo.
 ### What are you going to do next week?
-
+Next week I'll work in the deliverable 3, do the diagrams corrections and finish the requirement and previous functionalities not quiet done.
 ### Was there any problem?
-
+not enough time.
 ## Alejandro Carmona
 
 ### What did you do last week?
