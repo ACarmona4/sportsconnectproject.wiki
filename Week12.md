@@ -33,7 +33,11 @@ Not really.
 ## Santiago Rodríguez
 
 ### What did you do last week?
+I started to develop my requirements for this sprint
 
 ### What are you going to do next week?
+I would like to finish my requirements related with the admin page (Delete, edit)
 
 ### Was there any problem?
+No
+
