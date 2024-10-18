@@ -33,8 +33,10 @@ It was a challenge to understand some of the librarys we wanted to use.
 ## Santiago Rodríguez
 
 ### What did you do last week?
+I finished my requirements and i showed to the team my advances and working in the presentation of this deliverable 
 
 ### What are you going to do next week?
-
+Next week we will planning the next sprint
 ### Was there any problem?
+Some problems with the time.
 
