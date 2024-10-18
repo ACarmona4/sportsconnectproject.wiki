@@ -9,7 +9,7 @@ Access Link: [Deployment Diagram](https://drive.google.com/file/d/13LpMRbCOSo2U3
 Access Link: [Component Diagram](https://drive.google.com/file/d/1rG2XeR3iqgXRJmMUAB1XRMSFueOVCMiz/view?usp=drive_link)
 
 ## 1.3 Data Model
-![Deliverable2_DataModel](https://github.com/user-attachments/assets/23ee67e3-daa1-4d51-a528-dcdebdefcbfd)
+![Deliverable3_DataModel](https://github.com/user-attachments/assets/48c77a9a-5451-41f9-9955-a806320be659)
 Access link: [Data Model](https://drive.google.com/file/d/17L-dWXmQcJb3CGrtWNSDYkw5p6_BFknu/view?usp=share_link)
 
 # 2. Corporate Image
