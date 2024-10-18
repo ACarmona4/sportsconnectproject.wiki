@@ -35,8 +35,11 @@ Not at all.
 ## Santiago Rodríguez
 
 ### What did you do last week?
+I was working with the team in the definition of the requirements needed to this sprint
 
 ### What are you going to do next week?
+I will start to develop my requirements and helping the team with the things that they would have problems
 
 ### Was there any problem?
+No
 
