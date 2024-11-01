@@ -41,7 +41,7 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
     XIV. [Weekly 14 - 16/10/2024](./Week15)
 
-     XV. [Weekly 15 - 16/10/2024](./Week16)
+     XV. [Weekly 15 - 30/10/2024](./Week16)
 
 
 
