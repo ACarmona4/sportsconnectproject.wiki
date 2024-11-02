@@ -22,11 +22,11 @@ not at all.
 ## Miguel Alejandro Gómez 
 
 ### What did you do last week?
-
+I worked on the suggestions made by the teacher for the deliverable 3.
 ### What are you going to do next week?
-
+Next week I will help to deploy our project to the cloud.
 ### Was there any problem?
-
+Not really.
 ## Santiago Rodríguez
 
 ### What did you do last week?
