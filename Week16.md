@@ -22,11 +22,11 @@ not at all.
 ## Miguel Alejandro Gómez 
 
 ### What did you do last week?
-
+Last week I worked on the deployment on the cloud of the project.
 ### What are you going to do next week?
-
+Next week I will focus to finish my requirements.
 ### Was there any problem?
-
+Not really.
 ## Santiago Rodríguez
 
 ### What did you do last week?
