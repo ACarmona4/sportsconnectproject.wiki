@@ -22,11 +22,11 @@ No at all.
 ## Miguel Alejandro Gómez 
 
 ### What did you do last week?
-
+Last week I worked on my requirements, and I made some advances for the requirements for the next sprint, also helped with the logo and slogan presentation on our web.
 ### What are you going to do next week?
-
+Next week I will plan with my team the next sprint.
 ### Was there any problem?
-
+Not really.
 
 ## Santiago Rodríguez
 
