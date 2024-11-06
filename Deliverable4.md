@@ -26,3 +26,30 @@
 # 2. Infographic
 ![Infografía Final - P1](https://github.com/user-attachments/assets/471851a3-86f1-403b-80eb-6b59abc4d5ef)
 
+# 3. System Design
+
+## 3.1 Deployment View
+
+## 3.2 Implementation View
+
+## 3.3 Data Model
+
+# 4. Usability Analysis
+| Comment / Observation               | Possible improvement action         | Improvement implementation (Yes / No) |
+|-------------------------------------|-------------------------------------|---------------------------------------|
+|                                     |                                     |                                       |
+|                                     |                                     |                                       |
+|                                     |                                     |                                       |
+|                                     |                                     |                                       |
+|                                     |                                     |                                       |
+|                                     |                                     |                                       |
+|                                     |                                     |                                       |
+
+# 5. Future Work
+In the future development of our application, much more advanced functionalities currently used in reservation systems could be integrated, such as automatic bookings, waitlist management, and also the management of advertisements or additional programs, which would be handled, in this case, by the sports department at EAFIT University. What the team has developed so far serves as a solid and functional foundation for achieving the desired objective: to improve and optimize the reservation process within the university. Similarly, reservation management could be implemented for external users to allow everything to be handled from a single place. Lastly, the final goal would be to deploy a mobile application to provide users of SportsConnect with easier access to all functionalities, which would be a considerable improvement in the near future.
+
+# 6. Repository
+[Click here](https://github.com/ACarmona4/sportsconnectproject) to access our repository. There you will find all the documentation and details about the development of the project.
+
+# 7. Video
+
