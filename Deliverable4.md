@@ -24,3 +24,5 @@
 | FR20                   | If a non-member of EAFIT completes a payment, the system shall be able to generate a payment receipt and send it via email.                                       | N               |
 
 # 2. Infographic
+![Infografía Final - P1](https://github.com/user-attachments/assets/471851a3-86f1-403b-80eb-6b59abc4d5ef)
+
