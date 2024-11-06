@@ -7,6 +7,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 2. [Deliverable 2: Solution design + Functionality preview](./Deliverable2)
 
 3. [Deliverable 3: MVP](./Deliverable3)
+
+4. [Deliverable 4: MVP + Documentation](./Deliverable4)
  
 
 # Reports
@@ -42,6 +44,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
     XIV. [Weekly 14 - 16/10/2024](./Week15)
 
      XV. [Weekly 15 - 30/10/2024](./Week16)
+
+    XVI. [Weekly 16 - 06/11/2024](./Week17)
 
 
 
