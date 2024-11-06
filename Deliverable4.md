@@ -1,1 +1,26 @@
-h
+# 1. Project Requirements
+
+| Requirement Identifier | Requirement                                                                                                                                                       | Developed (Y/N) |
+|------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
+| FR01                   | The system shall provide admins with the ability to create the facilities for booking.                                                                            | Y               |
+| FR02                   | The system shall provide users with the ability to check the available hours for booking each facility.                                                           | Y               |
+| FR03                   | When the availability of a space is confirmed, the system shall provide the user with the ability to make a reservation for the facility selected.                | Y               |
+| FR04                   | If a user has an active reservation and requests to cancel it, the system shall provide the user with the ability to cancel the reservation.                      | Y               |
+| FR05                   | The system shall provide admins with the ability to restrict access to a facility if they need to.                                                                | Y               |
+| FR06                   | The system shall provide admins with the ability to update the facilities information as needed.                                                                  | Y               |
+| FR07                   | The system shall provide admins with the ability to delete the facilities information as needed.                                                                  | Y               |
+| FR08                   | If a user has an active reservation and requests to update it, the system must check the availability of the facility and then provide the user with the ability. | Y               |
+| FR09                   | The system shall define date limits to make reservations, up to 7 days in advance.                                                                                | Y               |
+| FR10                   | If it is a user's first time using the web, the system shall provide the user with the ability to sign up.                                                        | Y               |
+| FR11                   | Before accessing the system, the system shall provide users and admins with the ability to log in.                                                                | Y               |
+| FR12                   | If a user completes the sign-up, then the system shall verify the user's status, determining whether they are part of the EAFIT community or not.                 | Y               |
+| FR13                   | The system should be able to limit the number of reservations made by a user per week.                                                                            | Y               |
+| FR14                   | The system shall provide users with the ability to update their personal information, such as contact details and preferences, within their profile settings.     | N               |
+| FR15                   | The system shall provide users with the ability to access their reservation history, allowing them to view past and upcoming bookings.                            | Y               |
+| FR16                   | After a user logs in, the system shall provide non-members of the EAFIT community with the ability to pay for each reservation they make.                        | N               |
+| FR17                   | The system could provide the admins with the ability to access a weekly review of relevant information.                                                           | Y               |
+| FR18                   | The system could create a reminder for each reservation and send it via email to users regarding their upcoming reservations.                                     | Y               |
+| FR19                   | The system could provide users with the ability to join a waitlist for facilities that are fully booked.                                                          | N               |
+| FR20                   | If a non-member of EAFIT completes a payment, the system shall be able to generate a payment receipt and send it via email.                                       | N               |
+
+# 2. Infographic
