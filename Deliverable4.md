@@ -37,7 +37,7 @@
 # 4. Usability Analysis
 | Comment / Observation               | Possible improvement action         | Improvement implementation (Yes / No) |
 |-------------------------------------|-------------------------------------|---------------------------------------|
-|                                     |                                     |                                       |
+| "Add a more intuitive interface for users to log-in"                                   |                                     |                                       |
 |                                     |                                     |                                       |
 |                                     |                                     |                                       |
 |                                     |                                     |                                       |
