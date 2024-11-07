@@ -37,8 +37,8 @@
 # 4. Usability Analysis
 | Comment / Observation               | Possible improvement action         | Improvement implementation (Yes / No) |
 |-------------------------------------|-------------------------------------|---------------------------------------|
-| "Add a more intuitive interface for users to log-in"                                   |                                     |                                       |
-|                                     |                                     |                                       |
+| "Add a more intuitive interface for users to log-in"                                   |                                     |                                       | "Be clearer in the process of booking a space by an unregistered user"
+| "Be clearer in the booking process with the availability of some facilities"                                    |                                     |                                       | "Add more advices for unregistered users to know what steps take before booking a space"
 |                                     |                                     |                                       |
 |                                     |                                     |                                       |
 |                                     |                                     |                                       |
