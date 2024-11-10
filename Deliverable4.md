@@ -35,6 +35,8 @@
 ![componentDiagram drawio](https://github.com/user-attachments/assets/d15de532-13e4-4980-a040-7bbd6e8fb169)
 
 ## 3.3 Data Model
+![componentDiagram drawio (1)](https://github.com/user-attachments/assets/ebcca8a3-0bdf-4ff6-8ccb-fb5218dc5eb7)
+
 
 # 4. Usability Analysis
 | Comment / Observation                                      | Possible improvement action                       | Improvement implementation (Yes / No) |
