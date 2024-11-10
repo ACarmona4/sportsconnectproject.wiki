@@ -32,6 +32,7 @@
 ![Copia de DeploymentDiagram drawio](https://github.com/user-attachments/assets/a3a2dfaa-d8b8-485a-866e-468cda4dac13)
 
 ## 3.2 Implementation View
+![componentDiagram drawio](https://github.com/user-attachments/assets/d15de532-13e4-4980-a040-7bbd6e8fb169)
 
 ## 3.3 Data Model
 
