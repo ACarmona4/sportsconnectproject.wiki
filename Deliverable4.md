@@ -41,14 +41,11 @@
 # 4. Usability Analysis
 | Comment / Observation                                      | Possible improvement action                       | Improvement implementation (Yes / No) |
 |------------------------------------------------------------|---------------------------------------------------|---------------------------------------|
-| Add a more intuitive interface for users to log-in         |                                                   |                                       |
-| Be clearer in the process of booking a space by an unregistered user |                                                   |                                       |
-| Be clearer in the booking process with the availability of some facilities |                                                   |                                       |
-| Add more guidance for unregistered users to know what steps to take before booking a space |                                                   |                                       |
-|                                     |                                     |                                       |
-|                                     |                                     |                                       |
-|                                     |                                     |                                       |
-|                                     |                                     |                                       |
+| Add a more intuitive interface for users to log-in         | Add clearer labels, and visual aids       |                                       |
+| Be clearer in the process of booking a space by an unregistered user | Add a pop-up or banner explaining the registration process and its benefits  |                                       |
+| Be clearer in the booking process with the availability of some facilities | Display in a user-friendlier way the availability slots  |                                       |
+| Add more guidance for unregistered users to know what steps to take before booking a space | Provide a step-by-step guide or FAQ section for unregistered users   |                                       |
+
 
 # 5. Future Work
 In the future development of our application, much more advanced functionalities currently used in reservation systems could be integrated, such as automatic bookings, waitlist management, and also the management of advertisements or additional programs, which would be handled, in this case, by the sports department at EAFIT University. What the team has developed so far serves as a solid and functional foundation for achieving the desired objective: to improve and optimize the reservation process within the university. Similarly, reservation management could be implemented for external users to allow everything to be handled from a single place. Lastly, the final goal would be to deploy a mobile application to provide users of SportsConnect with easier access to all functionalities, which would be a considerable improvement in the near future.
