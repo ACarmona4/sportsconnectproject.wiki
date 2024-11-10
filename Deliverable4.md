@@ -29,6 +29,7 @@
 # 3. System Design
 
 ## 3.1 Deployment View
+![Copia de DeploymentDiagram drawio](https://github.com/user-attachments/assets/a3a2dfaa-d8b8-485a-866e-468cda4dac13)
 
 ## 3.2 Implementation View
 
