@@ -54,4 +54,5 @@ In the future development of our application, much more advanced functionalities
 [Click here](https://github.com/ACarmona4/sportsconnectproject) to access our repository. There you will find all the documentation and details about the development of the project.
 
 # 7. Video
+[Click here](https://youtu.be/2_kId7pLqQU) to watch the video of the review of our final sprint.
 
