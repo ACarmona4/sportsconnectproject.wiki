@@ -43,7 +43,7 @@
 |------------------------------------------------------------|---------------------------------------------------|---------------------------------------|
 | Add a more intuitive interface for users to log-in         | Add clearer labels, and visual aids       |     Y                                  |
 | Be clearer in the process of booking a space by an unregistered user | Add a pop-up or banner explaining the registration process and its benefits  |    Y                                   |
-| Be clearer in the booking process with the availability of some facilities | Display in a user-friendlier way the availability slots  |                                       | Y
+| Be clearer in the booking process with the availability of some facilities | Display in a user-friendlier way the availability slots  |                                       |       Y
 | Add more guidance for unregistered users to know what steps to take before booking a space | Provide a step-by-step guide or FAQ section for unregistered users   |     Y                                  |
 
 
