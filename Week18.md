@@ -22,11 +22,13 @@ not at all.
 ## Miguel Alejandro Gómez 
 
 ### What did you do last week?
+Last week I finished to work on my requirements and to adjust the graphs.
 
 ### What are you going to do next week?
+This was the last week of the last spring.
 
 ### Was there any problem?
-
+Not at all.
 ## Santiago Rodríguez
 
 ### What did you do last week?
