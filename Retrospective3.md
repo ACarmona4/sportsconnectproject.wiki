@@ -1,13 +1,13 @@
-# Retrospective Sprint 3 - 16/10/2024
+# Retrospective Sprint 4 - 13/11/2024
 
 ## What should we continue to do?
 
-In this sprint, we observed that continuing with our well-established workflow of discussing the requirements and the ideas before starting any new development allowed us to deliver features more efficiently. Keeping regular communication across the team was once again key to identifying potential problems early and resolving them quickly. We also maintained our practice of researching before implementing any changes, which contributed to more robust solutions and code that is easier for everyone to understand.
+During this sprint, we benefited greatly from continuing our practice of having detailed discussions before starting new tasks. This approach once again ensured clarity and alignment among team members, enabling us to deliver features more efficiently. Regular stand-up meetings helped us identify blockers early, fostering a collaborative environment to resolve them. 
 
 ## What should we start doing?
 
-We noticed that even though we had improved time optimization, some tasks still ended up taking longer than anticipated due to unplanned issues. We also want to start defining some things tha are not in the requirements, but we want to implement in our project.
+We realized the need to better prioritize backlog refinement meetings to ensure all requirements are fully studied before the sprint begins. This would help reduce ambiguity and rework during development. Furthermore, we want to start introducing a more structured testing process to catch some minor errors earlier.
 
 ## What should we stop doing?
 
-We need to stop leaving certain tasks for the end of the sprint without a clear plan. This often led to last-minute rushes and made it difficult to implement small changes effectively.
+It became evident that carrying over too many tasks from previous sprints without proper reassessment adds unnecessary complexity to the current sprint. We need to stop overloading ourselves with too many stretch goals, as it can compromise the quality of our work. Additionally, we should avoid multitasking across unrelated tasks, as it has occasionally led to slower progress on high-priority features.
