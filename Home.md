@@ -47,6 +47,8 @@ Welcome to SportsConnect EAFIT! Here you will find all the documentation about o
 
     XVI. [Weekly 16 - 06/11/2024](./Week17)
 
+   XVII. [Weekly 17 - 13/11/2024](./Week18)
+
 
 
 2. Retrospective
